@@ -1,0 +1,967 @@
+{
+  "exerciseCount": 104,
+  "photographCount": 6,
+  "diagramCount": 98,
+  "exercises": [
+    {
+      "id": "sh1",
+      "name": "Shoulder Pendulum",
+      "image": "hep-images/sh1.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11953149/",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6edf/11953149/7b23c027d5ea/520_2025_9373_Fig6_HTML.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Gonz\u00e1lez-Rubino JB, Mart\u00edn-Valero R, Vinolo-Gil MJ. Physiotherapy protocol to reduce the evolution time of axillary web syndrome in women post-breast cancer surgery: a randomized clinical trial. Figure 6, left panel. Cropped.",
+      "shows": "Person leaning on a table with one hand, other arm hanging down, matching the pendulum starting position.",
+      "changes": "Cropped to the left panel of Figure 6."
+    },
+    {
+      "id": "sh2",
+      "name": "Wall Finger Walk",
+      "image": "hep-images/sh2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh3",
+      "name": "Shoulder Flexion AROM",
+      "image": "hep-images/sh3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "GRASP trial photographs of shoulder flexion are CC BY, but the figure files could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "sh4",
+      "name": "Shoulder Abduction",
+      "image": "hep-images/sh4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "GRASP trial photographs of shoulder abduction could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "sh5",
+      "name": "External Rotation with Band",
+      "image": "hep-images/sh5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A GRASP photograph described as external rotation with a band could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "sh6",
+      "name": "Scapular Retraction",
+      "image": "hep-images/sh6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh7",
+      "name": "Sleeper Stretch",
+      "image": "hep-images/sh7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A GRASP sleeper-stretch photograph could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "sh8",
+      "name": "Towel Slides on Counter",
+      "image": "hep-images/sh8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh9",
+      "name": "Shoulder IR with Band",
+      "image": "hep-images/sh9.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A GRASP internal-rotation photograph could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "el1",
+      "name": "Elbow Flexion & Extension",
+      "image": "hep-images/el1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "el2",
+      "name": "Forearm Pronation & Supination",
+      "image": "hep-images/el2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "el3",
+      "name": "Bicep Curl Light Weight",
+      "image": "hep-images/el3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "el4",
+      "name": "Tricep Extension Overhead",
+      "image": "hep-images/el4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w1",
+      "name": "Wrist Flexion & Extension",
+      "image": "hep-images/w1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w2",
+      "name": "Wrist Radial & Ulnar Deviation",
+      "image": "hep-images/w2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w3",
+      "name": "Putty Pinch Strengthening",
+      "image": "hep-images/w3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w4",
+      "name": "Tendon Glides",
+      "image": "hep-images/w4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w5",
+      "name": "Finger Spread & Squeeze",
+      "image": "hep-images/w5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w6",
+      "name": "Thumb Opposition",
+      "image": "hep-images/w6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w7",
+      "name": "Grip Strengthening",
+      "image": "hep-images/w7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "n1",
+      "name": "Chin Tucks",
+      "image": "hep-images/n1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY chin-tuck photograph is described in a JMIR appendix, but the image file could not be retrieved and visually checked here, so the diagram was kept."
+    },
+    {
+      "id": "n2",
+      "name": "Neck Rotation",
+      "image": "hep-images/n2.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neck_exercises.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Neck_exercises.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Harrygouvas. Neck exercises. Wikimedia Commons. Cropped to the right-hand rotation panel. Adapted image remains under CC BY-SA 3.0.",
+      "shows": "Person turning the head to the side with the chin level.",
+      "changes": "Cropped to the rightmost panel."
+    },
+    {
+      "id": "n3",
+      "name": "Lateral Neck Stretch",
+      "image": "hep-images/n3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY-SA neck-tilt photo was found, but it does not show the opposite hand gently increasing the stretch, so it was not used."
+    },
+    {
+      "id": "n4",
+      "name": "Cervical Extension Stretch",
+      "image": "hep-images/n4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "n5",
+      "name": "Neck Isometrics",
+      "image": "hep-images/n5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr1",
+      "name": "Seated Trunk Rotation",
+      "image": "hep-images/tr1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr2",
+      "name": "Pelvic Tilts",
+      "image": "hep-images/tr2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr3",
+      "name": "Bridging",
+      "image": "hep-images/tr3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "Licensed bridge images found were a single-leg bridge, a gymnastic backbend, or an illustration, not a two-foot supine bridge."
+    },
+    {
+      "id": "tr4",
+      "name": "Seated Marching",
+      "image": "hep-images/tr4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr5",
+      "name": "Quadruped Arm & Leg Reach",
+      "image": "hep-images/tr5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr6",
+      "name": "Standing Side Bends",
+      "image": "hep-images/tr6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr7",
+      "name": "Dead Bug",
+      "image": "hep-images/tr7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h1",
+      "name": "Hip Abduction Side-Lying",
+      "image": "hep-images/h1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h2",
+      "name": "Heel Slides",
+      "image": "hep-images/h2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY figure panel is captioned as heel slides, but the heel and lower leg are covered by a sheet, so the photograph does not show the heel staying on the bed. The diagram was kept."
+    },
+    {
+      "id": "h3",
+      "name": "Hip Abduction Standing",
+      "image": "hep-images/h3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h4",
+      "name": "Standing Hip Extension",
+      "image": "hep-images/h4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h5",
+      "name": "Clamshells",
+      "image": "hep-images/h5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h6",
+      "name": "Mini-Squats at Counter",
+      "image": "hep-images/h6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY-SA mini-squat photo shows the squat but not the counter required by this exercise."
+    },
+    {
+      "id": "h7",
+      "name": "Hip Flexor Stretch Standing",
+      "image": "hep-images/h7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h8",
+      "name": "Supine Hip Flexion",
+      "image": "hep-images/h8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k1",
+      "name": "Quad Sets",
+      "image": "hep-images/k1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY quadriceps-set figure is a close-up with a towel under the heel and does not clearly show the catalog position, so it was not used."
+    },
+    {
+      "id": "k2",
+      "name": "Short-Arc Quads",
+      "image": "hep-images/k2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k3",
+      "name": "Long-Arc Quads",
+      "image": "hep-images/k3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A CC BY seated knee-extension photo shows a therapist holding the leg and a cervical collar, not an independent long-arc quad."
+    },
+    {
+      "id": "k4",
+      "name": "Hamstring Curls Standing",
+      "image": "hep-images/k4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k5",
+      "name": "Wall Sit",
+      "image": "hep-images/k5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k6",
+      "name": "Step-Ups Low Step",
+      "image": "hep-images/k6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k7",
+      "name": "Heel Raises",
+      "image": "hep-images/k7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A standing calf-raise photo uses dumbbells and a step, which this exercise does not."
+    },
+    {
+      "id": "k8",
+      "name": "Terminal Knee Extension Band",
+      "image": "hep-images/k8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a1",
+      "name": "Ankle Pumps",
+      "image": "hep-images/a1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a2",
+      "name": "Ankle Circles",
+      "image": "hep-images/a2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a3",
+      "name": "Towel Scrunches",
+      "image": "hep-images/a3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a4",
+      "name": "Heel Walks",
+      "image": "hep-images/a4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a5",
+      "name": "Toe Walks",
+      "image": "hep-images/a5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a6",
+      "name": "Marble Pickups",
+      "image": "hep-images/a6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a7",
+      "name": "Calf Stretch Standing",
+      "image": "hep-images/a7.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421483/",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5d2a/11421483/cc913887e9f0/cureus-0016-00000067730-i03.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Gangwani N, Kaur G, Phansopkar P. Reviving Movement and Stability: A Case Series on Different Innovative Rehabilitation Strategies Post-anterior Cruciate Ligament Reconstruction. Cureus. Figure 3A, wall calf stretch. Cropped.",
+      "shows": "Person facing a wall with hands on the wall, back leg straight, and back heel on the floor.",
+      "changes": "Cropped to panel A."
+    },
+    {
+      "id": "a8",
+      "name": "Resistance Band Dorsiflexion",
+      "image": "hep-images/a8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b1",
+      "name": "Single Leg Stand",
+      "image": "hep-images/b1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "Licensed single-leg stand photos do not show the person standing near a counter, and one Commons file is an illustration."
+    },
+    {
+      "id": "b2",
+      "name": "Weight Shifts Side to Side",
+      "image": "hep-images/b2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b3",
+      "name": "Sit to Stand",
+      "image": "hep-images/b3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "Sit-to-stand photos found were therapist-assisted, pediatric, or licensed for noncommercial use only."
+    },
+    {
+      "id": "b4",
+      "name": "Tandem Stance",
+      "image": "hep-images/b4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b5",
+      "name": "Heel-to-Toe Walking",
+      "image": "hep-images/b5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b6",
+      "name": "Side-Stepping",
+      "image": "hep-images/b6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b7",
+      "name": "Marching Eyes Closed",
+      "image": "hep-images/b7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "b8",
+      "name": "Foam Pad Standing",
+      "image": "hep-images/b8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "A foam or BOSU balance photo did not match standing on a foam pad or folded blanket with feet together."
+    },
+    {
+      "id": "c1",
+      "name": "Morning Routine Sequencing",
+      "image": "hep-images/c1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c2",
+      "name": "Meal Prep Practice",
+      "image": "hep-images/c2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c3",
+      "name": "Medication Management",
+      "image": "hep-images/c3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "Licensed pill-organizer photos show the organizer only, not a person sorting medications into it."
+    },
+    {
+      "id": "c4",
+      "name": "Dressing Techniques",
+      "image": "hep-images/c4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c5",
+      "name": "Energy Conservation 4 Ps",
+      "image": "hep-images/c5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "br1",
+      "name": "Diaphragmatic Breathing",
+      "image": "hep-images/br1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No licensed photograph was found of a person with one hand on the chest and one on the belly during diaphragmatic breathing."
+    },
+    {
+      "id": "br2",
+      "name": "Pursed-Lip Breathing",
+      "image": "hep-images/br2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "br3",
+      "name": "Incentive Spirometry",
+      "image": "hep-images/br3.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9674187/",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c3d8/9674187/ab4433df112f/cureus-0014-00000030545-i02.jpg",
+      "license": "Creative Commons Attribution License, as stated on the PMC record",
+      "licenseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9674187/",
+      "attribution": "Kaple N, Jain M, Yadav V, Bhakaney P. A Combat Journey With Pulmonary Rehabilitation and Palliative Care in a Patient With Pleural Effusion, Secondary to Metaplastic Breast Carcinoma. Cureus. Figure 2. Face already redacted in the source figure.",
+      "shows": "Patient sitting and breathing in through an incentive spirometer mouthpiece.",
+      "changes": "None beyond the source figure."
+    },
+    {
+      "id": "br4",
+      "name": "Active Cycle of Breathing",
+      "image": "hep-images/br4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "fb1",
+      "name": "Sit to Stand Repetitions",
+      "image": "hep-images/fb1.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "fb2",
+      "name": "Standing March with High Knees",
+      "image": "hep-images/fb2.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "fb3",
+      "name": "Clock Reach Balance",
+      "image": "hep-images/fb3.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "fb4",
+      "name": "Step Through Walking",
+      "image": "hep-images/fb4.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "fb5",
+      "name": "Stair Training (Step-Over-Step)",
+      "image": "hep-images/fb5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh10",
+      "name": "Shoulder Horizontal Abduction",
+      "image": "hep-images/sh10.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh11",
+      "name": "PNF Diagonal Pattern D1",
+      "image": "hep-images/sh11.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "sh12",
+      "name": "Shoulder Flexion with Cane",
+      "image": "hep-images/sh12.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h9",
+      "name": "Piriformis Stretch",
+      "image": "hep-images/h9.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h10",
+      "name": "Lateral Band Walk",
+      "image": "hep-images/h10.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "h11",
+      "name": "Hip Adductor Squeeze",
+      "image": "hep-images/h11.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "k9",
+      "name": "Straight Leg Raise",
+      "image": "hep-images/k9.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straight_Leg_Raise_Exercise.jpeg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Straight_Leg_Raise_Exercise.jpeg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Fruityfruit. Straight Leg Raise Exercise. Wikimedia Commons.",
+      "shows": "Person lying on the back, opposite knee bent with the foot down, straight leg raised.",
+      "changes": "None."
+    },
+    {
+      "id": "k10",
+      "name": "Prone Knee Flexion Stretch",
+      "image": "hep-images/k10.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421483/",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5d2a/11421483/cc913887e9f0/cureus-0016-00000067730-i03.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Gangwani N, Kaur G, Phansopkar P. Reviving Movement and Stability: A Case Series on Different Innovative Rehabilitation Strategies Post-anterior Cruciate Ligament Reconstruction. Cureus. Figure 3D, prone knee flexion. Cropped.",
+      "shows": "Person lying face down and bending the knee so the heel moves toward the buttocks.",
+      "changes": "Cropped to panel D."
+    },
+    {
+      "id": "k11",
+      "name": "Patella Mobilization",
+      "image": "hep-images/k11.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "a9",
+      "name": "Single Leg Heel Raise",
+      "image": "hep-images/a9.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "The single-leg heel-raise photo found uses dumbbells and a gym step."
+    },
+    {
+      "id": "a10",
+      "name": "Wobble Board Balance",
+      "image": "hep-images/a10.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w8",
+      "name": "Nerve Gliding \\u2014 Median",
+      "image": "hep-images/w8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "w9",
+      "name": "Wrist Circumduction",
+      "image": "hep-images/w9.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "n6",
+      "name": "Cervical Retraction + Extension",
+      "image": "hep-images/n6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "n7",
+      "name": "Scalene Stretch",
+      "image": "hep-images/n7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr8",
+      "name": "Cat-Cow Stretch",
+      "image": "hep-images/tr8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "Public-domain hands-and-knees yoga photos were found, but one shows a sagging back with the head lowered and the other shows a cow arch. Neither clearly shows the cat-cow movement described for this exercise, so the diagram was kept."
+    },
+    {
+      "id": "tr9",
+      "name": "Thoracic Extension over Roll",
+      "image": "hep-images/tr9.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "tr10",
+      "name": "Diaphragm Strengthening \\u2014 Belly Weight",
+      "image": "hep-images/tr10.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "el5",
+      "name": "Wrist Extensor Stretch",
+      "image": "hep-images/el5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "el6",
+      "name": "Wrist Flexor Stretch",
+      "image": "hep-images/el6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c6",
+      "name": "Upper Extremity ADL Training",
+      "image": "hep-images/c6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c7",
+      "name": "Functional Mobility \\u2014 Bed to Chair",
+      "image": "hep-images/c7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "c8",
+      "name": "Home Safety Assessment Walk-Through",
+      "image": "hep-images/c8.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "br5",
+      "name": "Huff Cough Technique",
+      "image": "hep-images/br5.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "br6",
+      "name": "Box Breathing (4-4-4-4)",
+      "image": "hep-images/br6.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    },
+    {
+      "id": "br7",
+      "name": "Segmental Breathing",
+      "image": "hep-images/br7.png",
+      "kind": "diagram",
+      "sourceUrl": null,
+      "license": "Original diagram created for HomeHealth Connect",
+      "unmatchedReason": "No properly licensed photograph of this exact exercise, body position, and equipment was found. The existing diagram is kept."
+    }
+  ]
+}

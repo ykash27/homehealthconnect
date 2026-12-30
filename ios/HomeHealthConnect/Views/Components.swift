@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct StatTile: View {
     var label: String
@@ -137,6 +138,30 @@ struct AppShell<Content: View>: View {
     }
 }
 
+struct ExerciseThumb: View {
+    var name: String?
+
+    var body: some View {
+        if let image = bundledImage {
+            Image(uiImage: image)
+                .resizable()
+                .scaledToFill()
+        } else {
+            HH.surfaceUp
+        }
+    }
+
+    private var bundledImage: UIImage? {
+        guard let name, !name.isEmpty else { return nil }
+        let base = (name as NSString).deletingPathExtension
+        let ext = (name as NSString).pathExtension
+        let url = Bundle.main.url(forResource: base, withExtension: ext, subdirectory: "hep-images")
+            ?? Bundle.main.url(forResource: base, withExtension: ext)
+        guard let url else { return nil }
+        return UIImage(contentsOfFile: url.path)
+    }
+}
+
 struct ExerciseRow: View {
     var exercise: Exercise
     var added: Bool = false
@@ -147,16 +172,9 @@ struct ExerciseRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .top, spacing: 10) {
-                AsyncImage(url: URL(string: exercise.photo ?? "")) { phase in
-                    switch phase {
-                    case .success(let image):
-                        image.resizable().scaledToFill()
-                    default:
-                        HH.surfaceUp
-                    }
-                }
-                .frame(width: compact ? 48 : 64, height: compact ? 48 : 64)
-                .clipShape(RoundedRectangle(cornerRadius: 10))
+                ExerciseThumb(name: exercise.photo)
+                    .frame(width: compact ? 48 : 64, height: compact ? 48 : 64)
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
 
                 VStack(alignment: .leading, spacing: 4) {
                     Text(exercise.name)
@@ -187,6 +205,11 @@ struct ExerciseRow: View {
                 Text(exercise.prec)
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundStyle(HH.amber)
+                if let credit = exercise.photoCredit, !credit.isEmpty {
+                    Text(credit)
+                        .font(.system(size: 10))
+                        .foregroundStyle(HH.textMid)
+                }
             }
         }
         .hhCard()
