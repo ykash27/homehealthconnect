@@ -1,0 +1,381 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01C73A2B957779922422D883 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B6B10A59219056B954D62E1 /* LoginView.swift */; };
+		0E6247FD7F087574232FBB16 /* PatientAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5F42A9D1DC61196864D970A /* PatientAppView.swift */; };
+		1E89629871C17350C4DB00AE /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB4655DCB609784CB16AFB2 /* Theme.swift */; };
+		23C698511EE828CCEAC38C82 /* StaffingAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4181A999FCB00F322AC48816 /* StaffingAppView.swift */; };
+		27FF6EE40FEFD3713E2D9FE3 /* HomeHealthConnectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F528C6F40925CDDA69C3E9D4 /* HomeHealthConnectApp.swift */; };
+		5AE682E32FDAAF567031D3D8 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62CAC16DE45E2C952BE2D531 /* AppStore.swift */; };
+		72D32D9329B74F3F9C7A3BCC /* PatientProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 097A7B68F53465068A2A168A /* PatientProfileView.swift */; };
+		7601969E254300F5F9600A2A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA481479726FC2553A1368E /* Components.swift */; };
+		818CD6120BB89E71BDE29555 /* AdminAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B439E4331E8FB4599E6A5A5C /* AdminAppView.swift */; };
+		90E3040B3383DCE64ED059CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 36345F286FD1B5242A3F929D /* Assets.xcassets */; };
+		B6C683673749AB4E31F567F7 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A9D73A42F3478DD5BF4D8 /* Models.swift */; };
+		B7DBAA8E712EE471599373DD /* seed.json in Resources */ = {isa = PBXBuildFile; fileRef = E4D520C05BE451B9DA0BFF10 /* seed.json */; };
+		F8086227BDCAF241B83406EA /* ClinicianAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05BA60CF24A1F6FC15C37BD3 /* ClinicianAppView.swift */; };
+		FBDD367C68E2BB9E9B96FD04 /* SuperAdminView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7211A65BD9D216AFBE886C9 /* SuperAdminView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05BA60CF24A1F6FC15C37BD3 /* ClinicianAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClinicianAppView.swift; sourceTree = "<group>"; };
+		097A7B68F53465068A2A168A /* PatientProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientProfileView.swift; sourceTree = "<group>"; };
+		36345F286FD1B5242A3F929D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4181A999FCB00F322AC48816 /* StaffingAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaffingAppView.swift; sourceTree = "<group>"; };
+		4BA481479726FC2553A1368E /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		4C4A9D73A42F3478DD5BF4D8 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		62CAC16DE45E2C952BE2D531 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		7B6B10A59219056B954D62E1 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		AD6AB4DD1BA34AA8027A2D13 /* HomeHealthConnect.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HomeHealthConnect.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B439E4331E8FB4599E6A5A5C /* AdminAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAppView.swift; sourceTree = "<group>"; };
+		C5F42A9D1DC61196864D970A /* PatientAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientAppView.swift; sourceTree = "<group>"; };
+		E4D520C05BE451B9DA0BFF10 /* seed.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = seed.json; sourceTree = "<group>"; };
+		F528C6F40925CDDA69C3E9D4 /* HomeHealthConnectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeHealthConnectApp.swift; sourceTree = "<group>"; };
+		F7211A65BD9D216AFBE886C9 /* SuperAdminView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperAdminView.swift; sourceTree = "<group>"; };
+		FCB4655DCB609784CB16AFB2 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A7B7C3EFCCB28C042AD8020 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B439E4331E8FB4599E6A5A5C /* AdminAppView.swift */,
+				05BA60CF24A1F6FC15C37BD3 /* ClinicianAppView.swift */,
+				4BA481479726FC2553A1368E /* Components.swift */,
+				7B6B10A59219056B954D62E1 /* LoginView.swift */,
+				C5F42A9D1DC61196864D970A /* PatientAppView.swift */,
+				097A7B68F53465068A2A168A /* PatientProfileView.swift */,
+				4181A999FCB00F322AC48816 /* StaffingAppView.swift */,
+				F7211A65BD9D216AFBE886C9 /* SuperAdminView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1D7C9015C42B978C383C8AFF /* HomeHealthConnect */ = {
+			isa = PBXGroup;
+			children = (
+				62CAC16DE45E2C952BE2D531 /* AppStore.swift */,
+				36345F286FD1B5242A3F929D /* Assets.xcassets */,
+				F528C6F40925CDDA69C3E9D4 /* HomeHealthConnectApp.swift */,
+				4C4A9D73A42F3478DD5BF4D8 /* Models.swift */,
+				FCB4655DCB609784CB16AFB2 /* Theme.swift */,
+				E0E3B16F33A4969BF8A7ED80 /* Resources */,
+				1A7B7C3EFCCB28C042AD8020 /* Views */,
+			);
+			path = HomeHealthConnect;
+			sourceTree = "<group>";
+		};
+		368918CDD336B9DDB31A28A7 = {
+			isa = PBXGroup;
+			children = (
+				1D7C9015C42B978C383C8AFF /* HomeHealthConnect */,
+				6A4F9ED1B14D9FBCB0A1BE49 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A4F9ED1B14D9FBCB0A1BE49 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AD6AB4DD1BA34AA8027A2D13 /* HomeHealthConnect.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0E3B16F33A4969BF8A7ED80 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E4D520C05BE451B9DA0BFF10 /* seed.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42ECE57EAAC6D2B9B56851A7 /* HomeHealthConnect */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AF8991A38E35DC361067F9E /* Build configuration list for PBXNativeTarget "HomeHealthConnect" */;
+			buildPhases = (
+				A4ADC8AFB4582C1982FC835E /* Sources */,
+				AC23EF5FA4B1CD6FBCA157B9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HomeHealthConnect;
+			packageProductDependencies = (
+			);
+			productName = HomeHealthConnect;
+			productReference = AD6AB4DD1BA34AA8027A2D13 /* HomeHealthConnect.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4B53E53A71D4340F22525C18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 2767D89F821862811A496908 /* Build configuration list for PBXProject "HomeHealthConnect" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 368918CDD336B9DDB31A28A7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A4F9ED1B14D9FBCB0A1BE49 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42ECE57EAAC6D2B9B56851A7 /* HomeHealthConnect */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC23EF5FA4B1CD6FBCA157B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90E3040B3383DCE64ED059CC /* Assets.xcassets in Resources */,
+				B7DBAA8E712EE471599373DD /* seed.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4ADC8AFB4582C1982FC835E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				818CD6120BB89E71BDE29555 /* AdminAppView.swift in Sources */,
+				5AE682E32FDAAF567031D3D8 /* AppStore.swift in Sources */,
+				F8086227BDCAF241B83406EA /* ClinicianAppView.swift in Sources */,
+				7601969E254300F5F9600A2A /* Components.swift in Sources */,
+				27FF6EE40FEFD3713E2D9FE3 /* HomeHealthConnectApp.swift in Sources */,
+				01C73A2B957779922422D883 /* LoginView.swift in Sources */,
+				B6C683673749AB4E31F567F7 /* Models.swift in Sources */,
+				0E6247FD7F087574232FBB16 /* PatientAppView.swift in Sources */,
+				72D32D9329B74F3F9C7A3BCC /* PatientProfileView.swift in Sources */,
+				23C698511EE828CCEAC38C82 /* StaffingAppView.swift in Sources */,
+				FBDD367C68E2BB9E9B96FD04 /* SuperAdminView.swift in Sources */,
+				1E89629871C17350C4DB00AE /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2CA17ED4714F18743122507F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HomeHealth Connect";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homehealthconnect.ios;
+				PRODUCT_NAME = HomeHealthConnect;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4044E0FAB24121BF9F245AC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HomeHealth Connect";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homehealthconnect.ios;
+				PRODUCT_NAME = HomeHealthConnect;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		867909C09E0E46EB81948FB7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FC684DD52F97C519A731B57F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2767D89F821862811A496908 /* Build configuration list for PBXProject "HomeHealthConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC684DD52F97C519A731B57F /* Debug */,
+				867909C09E0E46EB81948FB7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4AF8991A38E35DC361067F9E /* Build configuration list for PBXNativeTarget "HomeHealthConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4044E0FAB24121BF9F245AC4 /* Debug */,
+				2CA17ED4714F18743122507F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4B53E53A71D4340F22525C18 /* Project object */;
+}
