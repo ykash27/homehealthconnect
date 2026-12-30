@@ -143,12 +143,12 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
         e.target.style.display = "none";
       }
     }
-  ), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 11, lineHeight: 1.65, marginBottom: 6 } }, ex.desc), ex.prec && /* @__PURE__ */ React.createElement("div", { style: { background: T2.amberDim, borderRadius: 7, padding: "5px 9px", color: T2.amber, fontSize: 10 } }, "\u26A0\uFE0F ", ex.prec)));
+  ), /* @__PURE__ */ ex.photoCredit && /* @__PURE__ */ React.createElement("div", { style: { color: T2.textDim, fontSize: 10, lineHeight: 1.4, marginBottom: 6 } }, ex.photoCredit), React.createElement("div", { style: { color: T2.textMid, fontSize: 11, lineHeight: 1.65, marginBottom: 6 } }, ex.desc), ex.prec && /* @__PURE__ */ React.createElement("div", { style: { background: T2.amberDim, borderRadius: 7, padding: "5px 9px", color: T2.amber, fontSize: 10 } }, "\u26A0\uFE0F ", ex.prec)));
   return /* @__PURE__ */ React.createElement(Card, { style: { padding: 0, overflow: "hidden", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { position: "relative", height: 190, overflow: "hidden", background: T2.surfaceUp } }, ex.photo ? /* @__PURE__ */ React.createElement(
     "img",
     {
       src: ex.photo,
-      alt: `${ex.name} diagram`,
+      alt: ex.name,
       style: { width: "100%", height: "100%", objectFit: "contain", background: "#EAF1F8" },
       onError: (e) => {
         e.target.style.display = "none";
@@ -158,7 +158,7 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
         e.target.parentNode.innerHTML = `<span style="font-size:60px">${emoji}</span>`;
       }
     }
-  ) : /* @__PURE__ */ React.createElement("div", { style: { height: "100%", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 56 } }, emoji), /* @__PURE__ */ React.createElement("span", { style: { color: T2.textDim, fontSize: 10 } }, regionLabel)), /* @__PURE__ */ React.createElement("div", { style: { position: "absolute", top: 10, left: 10, display: "flex", gap: 5, pointerEvents: "none" } }, /* @__PURE__ */ React.createElement("span", { style: { background: `${col}EE`, color: "#fff", fontSize: 9, fontWeight: 700, borderRadius: 20, padding: "3px 9px", backdropFilter: "blur(4px)" } }, regionLabel), /* @__PURE__ */ React.createElement("span", { style: { background: `${DC[ex.diff]}EE`, color: "#fff", fontSize: 9, fontWeight: 700, borderRadius: 20, padding: "3px 9px", backdropFilter: "blur(4px)" } }, ex.diff))), /* @__PURE__ */ React.createElement("div", { style: { padding: "14px 15px", borderTop: `3px solid ${col}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { color: T2.text, fontWeight: 800, fontSize: 15, flex: 1, lineHeight: 1.3 } }, ex.name), /* @__PURE__ */ React.createElement("div", { style: { background: T2.surfaceUp, borderRadius: 9, padding: "6px 10px", textAlign: "center", flexShrink: 0, marginLeft: 10, border: `1px solid ${T2.border}` } }, /* @__PURE__ */ React.createElement("div", { style: { color: col, fontWeight: 900, fontSize: 14 } }, ex.sets, "\xD7", ex.reps), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textDim, fontSize: 9, marginTop: 1 } }, ex.dur))), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 12, lineHeight: 1.7, marginBottom: 10 } }, ex.desc), ex.prec && /* @__PURE__ */ React.createElement("div", { style: { background: T2.amberDim, border: `1px solid ${T2.amber}33`, borderRadius: 9, padding: "8px 11px", marginBottom: 12, display: "flex", gap: 8, alignItems: "flex-start" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 14, flexShrink: 0 } }, "\u26A0\uFE0F"), /* @__PURE__ */ React.createElement("span", { style: { color: T2.amber, fontSize: 12, lineHeight: 1.5 } }, ex.prec)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, onAdd && /* @__PURE__ */ React.createElement(
+  ) : /* @__PURE__ */ React.createElement("div", { style: { height: "100%", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 56 } }, emoji), /* @__PURE__ */ React.createElement("span", { style: { color: T2.textDim, fontSize: 10 } }, regionLabel)), /* @__PURE__ */ React.createElement("div", { style: { position: "absolute", top: 10, left: 10, display: "flex", gap: 5, pointerEvents: "none" } }, /* @__PURE__ */ React.createElement("span", { style: { background: `${col}EE`, color: "#fff", fontSize: 9, fontWeight: 700, borderRadius: 20, padding: "3px 9px", backdropFilter: "blur(4px)" } }, regionLabel), /* @__PURE__ */ React.createElement("span", { style: { background: `${DC[ex.diff]}EE`, color: "#fff", fontSize: 9, fontWeight: 700, borderRadius: 20, padding: "3px 9px", backdropFilter: "blur(4px)" } }, ex.diff))), /* @__PURE__ */ React.createElement("div", { style: { padding: "14px 15px", borderTop: `3px solid ${col}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { color: T2.text, fontWeight: 800, fontSize: 15, flex: 1, lineHeight: 1.3 } }, ex.name), /* @__PURE__ */ React.createElement("div", { style: { background: T2.surfaceUp, borderRadius: 9, padding: "6px 10px", textAlign: "center", flexShrink: 0, marginLeft: 10, border: `1px solid ${T2.border}` } }, /* @__PURE__ */ React.createElement("div", { style: { color: col, fontWeight: 900, fontSize: 14 } }, ex.sets, "\xD7", ex.reps), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textDim, fontSize: 9, marginTop: 1 } }, ex.dur))), /* @__PURE__ */ ex.photoCredit && /* @__PURE__ */ React.createElement("div", { style: { color: T2.textDim, fontSize: 10, lineHeight: 1.4, marginBottom: 8 } }, ex.photoCredit), React.createElement("div", { style: { color: T2.textMid, fontSize: 12, lineHeight: 1.7, marginBottom: 10 } }, ex.desc), ex.prec && /* @__PURE__ */ React.createElement("div", { style: { background: T2.amberDim, border: `1px solid ${T2.amber}33`, borderRadius: 9, padding: "8px 11px", marginBottom: 12, display: "flex", gap: 8, alignItems: "flex-start" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 14, flexShrink: 0 } }, "\u26A0\uFE0F"), /* @__PURE__ */ React.createElement("span", { style: { color: T2.amber, fontSize: 12, lineHeight: 1.5 } }, ex.prec)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, onAdd && /* @__PURE__ */ React.createElement(
     "button",
     {
       onClick: () => onAdd(ex.id),
@@ -186,7 +186,7 @@ const ALL_EX = [
     diff: "Easy",
     desc: "Lean forward supporting yourself on a table with your good arm. Let the affected arm hang freely. Make small clockwise circles, then counterclockwise. Gravity provides gentle traction.",
     prec: "Stop immediately if sharp or shooting pain occurs.",
-    photo: "hep-images/sh1.png"
+    photo: "hep-images/sh1.jpg", photoCredit: "Photo: Gonz\u00e1lez-Rubino JB, Mart\u00edn-Valero R, Vinolo-Gil MJ. Physiotherapy protocol to reduce the evolution time of axillary web syndrome in women post-breast cancer surgery: a randomized clinical trial. Figure 6, left panel. Cropped. License: CC BY 4.0."
   },
   {
     id: "sh2",
@@ -441,7 +441,7 @@ const ALL_EX = [
     diff: "Easy",
     desc: "Sit tall with chin level. Slowly turn head to the right as far as comfortable, hold 3 seconds. Return to center. Repeat to the left. Do not tilt or tuck chin during rotation.",
     prec: "Stop immediately if dizziness, headache, or ringing in ears occurs.",
-    photo: "hep-images/n2.png"
+    photo: "hep-images/n2.jpg", photoCredit: "Photo: Harrygouvas. Neck exercises. Wikimedia Commons. Cropped to the right-hand rotation panel. Adapted image remains under CC BY-SA 3.0. License: CC BY-SA 3.0."
   },
   {
     id: "n3",
@@ -841,7 +841,7 @@ const ALL_EX = [
     diff: "Easy",
     desc: "Stand facing a wall with hands on wall. Step affected foot back. Keep back knee straight and back heel flat on floor. Lean toward wall to feel stretch in back calf. Hold 30 seconds.",
     prec: "Keep back heel down throughout. Do not bounce.",
-    photo: "hep-images/a7.png"
+    photo: "hep-images/a7.jpg", photoCredit: "Photo: Gangwani N, Kaur G, Phansopkar P. Reviving Movement and Stability: A Case Series on Different Innovative Rehabilitation Strategies Post-anterior Cruciate Ligament Reconstruction. Cureus. Figure 3A, wall calf stretch. Cropped. License: CC BY 4.0."
   },
   {
     id: "a8",
@@ -1048,7 +1048,7 @@ const ALL_EX = [
     diff: "Easy",
     desc: "Place mouthpiece in lips. Breathe out normally then breathe in slowly and deeply through the spirometer to raise the piston as high as possible. Hold 3 seconds. Rest 30 seconds between breaths.",
     prec: "Post-surgical patients: prevents atelectasis. Use the device provided by hospital.",
-    photo: "hep-images/br3.png"
+    photo: "hep-images/br3.jpg", photoCredit: "Photo: Kaple N, Jain M, Yadav V, Bhakaney P. A Combat Journey With Pulmonary Rehabilitation and Palliative Care in a Patient With Pleural Effusion, Secondary to Metaplastic Breast Carcinoma. Cureus. Figure 2. Face already redacted in the source figure. License: Creative Commons Attribution License, as stated on the PMC record."
   },
   {
     id: "br4",
@@ -1208,7 +1208,7 @@ const ALL_EX = [
     diff: "Medium",
     desc: "Lie on back. Bend uninvolved knee with foot flat. Tighten quad of straight leg and raise it to height of bent knee. Hold 2 seconds. Lower slowly over 3 seconds. Excellent post-surgical quad builder.",
     prec: "Keep low back flat on floor. Do not let back arch as leg raises.",
-    photo: "hep-images/k9.png"
+    photo: "hep-images/k9.jpg", photoCredit: "Photo: Fruityfruit. Straight Leg Raise Exercise. Wikimedia Commons. License: CC BY-SA 3.0."
   },
   {
     id: "k10",
@@ -1220,7 +1220,7 @@ const ALL_EX = [
     diff: "Medium",
     desc: "Lie face down. Bend knee bringing heel toward buttocks as far as comfortable. Can use towel loop around ankle to assist. Hold 30 seconds. Stretches quadriceps and improves knee flexion ROM.",
     prec: "Stop if sharp knee pain. Only go to comfortable range. Flat surface required.",
-    photo: "hep-images/k10.png"
+    photo: "hep-images/k10.jpg", photoCredit: "Photo: Gangwani N, Kaur G, Phansopkar P. Reviving Movement and Stability: A Case Series on Different Innovative Rehabilitation Strategies Post-anterior Cruciate Ligament Reconstruction. Cureus. Figure 3D, prone knee flexion. Cropped. License: CC BY 4.0."
   },
   {
     id: "k11",

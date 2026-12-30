@@ -70,6 +70,7 @@ struct Exercise: Codable, Identifiable, Hashable {
     var desc: String
     var prec: String
     var photo: String?
+    var photoCredit: String?
 }
 
 struct DiagnosisTemplate: Codable, Identifiable, Hashable {
