@@ -108,8 +108,8 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
     {
       onClick: () => setShowDetail((v) => !v),
       style: {
-        width: 48,
-        height: 48,
+        width: 120,
+        height: 80,
         borderRadius: 10,
         overflow: "hidden",
         flexShrink: 0,
@@ -126,7 +126,7 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
       {
         src: ex.photo,
         alt: ex.name,
-        style: { width: "100%", height: "100%", objectFit: "cover" },
+        style: { width: "100%", height: "100%", objectFit: "contain", background: "#EAF1F8" },
         onError: (e) => {
           e.target.style.display = "none";
           e.target.parentNode.innerHTML = `<span style="font-size:22px">${emoji}</span>`;
@@ -138,7 +138,7 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
     {
       src: ex.photo,
       alt: ex.name,
-      style: { width: "100%", height: 140, objectFit: "cover", borderRadius: 9, marginBottom: 8 },
+      style: { width: "100%", height: 180, objectFit: "contain", background: "#EAF1F8", borderRadius: 9, marginBottom: 8 },
       onError: (e) => {
         e.target.style.display = "none";
       }
@@ -149,7 +149,7 @@ const ExerciseCard = ({ ex, onAdd, added, onRemove, compact = false }) => {
     {
       src: ex.photo,
       alt: `${ex.name} diagram`,
-      style: { width: "100%", height: "100%", objectFit: "cover" },
+      style: { width: "100%", height: "100%", objectFit: "contain", background: "#EAF1F8" },
       onError: (e) => {
         e.target.style.display = "none";
         e.target.parentNode.style.display = "flex";

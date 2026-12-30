@@ -24,16 +24,133 @@ CAPTION = "#0F2744"
 WHITE = "#FFFFFF"
 
 
-def svg_wrap(name: str, body: str) -> str:
+POSITIONS = {
+    "sh1": "Leaning on table",
+    "sh2": "Standing at wall",
+    "sh3": "Standing",
+    "sh4": "Standing",
+    "sh5": "Standing with band",
+    "sh6": "Standing",
+    "sh7": "Side-lying",
+    "sh8": "Standing at counter",
+    "sh9": "Standing with band",
+    "sh10": "Lying face down",
+    "sh11": "Standing",
+    "sh12": "Standing with cane",
+    "el1": "Seated at table",
+    "el2": "Standing with hammer",
+    "el3": "Standing with weight",
+    "el4": "Seated",
+    "el5": "Standing",
+    "el6": "Standing",
+    "w1": "Forearm on table",
+    "w2": "Forearm on table",
+    "w3": "Hand with putty",
+    "w4": "Hand positions",
+    "w5": "Hand on table",
+    "w6": "Hand",
+    "w7": "Hand with ball",
+    "w8": "Standing",
+    "w9": "Forearm on table",
+    "n1": "Standing",
+    "n2": "Standing",
+    "n3": "Seated or standing",
+    "n4": "Standing",
+    "n5": "Standing",
+    "n6": "Standing",
+    "n7": "Standing",
+    "tr1": "Seated",
+    "tr2": "Lying on back",
+    "tr3": "Lying on back",
+    "tr4": "Seated",
+    "tr5": "Hands and knees",
+    "tr6": "Standing at counter",
+    "tr7": "Lying on back",
+    "tr8": "Hands and knees",
+    "tr9": "Lying on back",
+    "tr10": "Lying on back",
+    "h1": "Side-lying",
+    "h2": "Lying on back",
+    "h3": "Standing at counter",
+    "h4": "Standing at counter",
+    "h5": "Side-lying",
+    "h6": "Standing at counter",
+    "h7": "Standing at counter",
+    "h8": "Lying on back",
+    "h9": "Lying on back",
+    "h10": "Standing with band",
+    "h11": "Lying on back",
+    "k1": "Lying on back",
+    "k2": "Lying on back",
+    "k3": "Seated",
+    "k4": "Standing at counter",
+    "k5": "Back against wall",
+    "k6": "Standing at step",
+    "k7": "Standing at counter",
+    "k8": "Standing with band",
+    "k9": "Lying on back",
+    "k10": "Lying face down",
+    "k11": "Seated",
+    "a1": "Lying, leg elevated",
+    "a2": "Seated",
+    "a3": "Seated",
+    "a4": "Standing at wall",
+    "a5": "Standing at wall",
+    "a6": "Seated",
+    "a7": "Standing at wall",
+    "a8": "Seated with band",
+    "a9": "Standing at counter",
+    "a10": "Standing on board",
+    "b1": "Standing on one leg",
+    "b2": "Standing at counter",
+    "b3": "Seated to standing",
+    "b4": "Standing heel-to-toe",
+    "b5": "Walking heel-to-toe",
+    "b6": "Standing sideways",
+    "b7": "Standing, eyes closed",
+    "b8": "Standing on foam",
+    "fb1": "Seated to standing",
+    "fb2": "Standing march",
+    "fb3": "Standing on one leg",
+    "fb4": "Walking",
+    "fb5": "Stairs with rail",
+    "c1": "Cue cards",
+    "c2": "Kitchen",
+    "c3": "Pill organizer",
+    "c4": "Seated dressing",
+    "c5": "4 Ps",
+    "c6": "Upper-body tasks",
+    "c7": "Bed to chair",
+    "c8": "Home walk-through",
+    "br1": "Seated",
+    "br2": "Pursed lips",
+    "br3": "Incentive spirometer",
+    "br4": "Breathing cycle",
+    "br5": "Seated",
+    "br6": "Box pattern",
+    "br7": "Seated",
+}
+
+
+def svg_wrap(name: str, body: str, position: str = "") -> str:
     safe = (
         name.replace("&", "&amp;")
         .replace("<", "&lt;")
         .replace(">", "&gt;")
     )
+    badge = ""
+    if position:
+        width = max(120, 11 * len(position) + 28)
+        badge = (
+            f'<rect x="16" y="14" width="{width}" height="30" rx="10" fill="#0F2744"/>'
+            f'<text x="{16 + width/2}" y="35" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" '
+            f'font-size="14" font-weight="700" fill="#FFFFFF">{position}</text>'
+        )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-label="{safe}">
   <rect width="600" height="400" fill="{BG}"/>
   <rect y="318" width="600" height="82" fill="{FLOOR}"/>
   {body}
+  {badge}
   <rect y="352" width="600" height="48" fill="{CAPTION}"/>
   <text x="300" y="382" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="{WHITE}">{safe}</text>
 </svg>
@@ -869,30 +986,52 @@ def _():
 # ── HIP ──────────────────────────────────────────────
 @scene("h1")
 def _():
+    # Front three-quarter view of a person lying on the LEFT side.
+    # Bottom leg stays on the bed; top leg lifts. Both legs are visible so this
+    # cannot be read as a supine straight-leg raise.
     return "".join([
-        bed(80, 260, 430),
-        head(140, 196, look="side"),
-        f'<rect x="168" y="206" width="150" height="44" rx="16" fill="{SHIRT}"/>',
-        limb(300, 228, 370, 228, PANTS, 16),
-        limb(300, 210, 390, 160, MOVE, 16),
-        foot(404, 154, "right"),
-        limb(180, 220, 150, 250, SKIN),
-        arrow(360, 210, 400, 150),
+        bed(70, 268, 460),
+        f'<rect x="92" y="214" width="78" height="28" rx="10" fill="#E2E8F0"/>',  # pillow
+        head(128, 196, look="front"),
+        f'<ellipse cx="230" cy="214" rx="78" ry="34" fill="{SHIRT}"/>',  # torso on side, chest facing viewer
+        f'<text x="230" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#ECFDF5" font-family="Arial">SIDE</text>',
+        limb(168, 214, 150, 248, SKIN),  # bottom arm
+        limb(250, 200, 292, 188, SKIN),  # top arm resting
+        # bottom leg stays on the mattress
+        limb(300, 228, 400, 236, PANTS, 20),
+        limb(400, 236, 468, 240, PANTS, 16),
+        foot(484, 244, "right"),
+        # top leg lifts toward the ceiling, still in the side-lying plane
+        limb(300, 206, 400, 150, MOVE, 20),
+        limb(400, 150, 468, 118, MOVE, 16),
+        foot(484, 112, "right"),
+        arrow(430, 168, 470, 100),
+        f'<text x="500" y="96" font-size="14" font-weight="700" fill="#0F766E" font-family="Arial">top leg</text>',
+        f'<text x="500" y="250" font-size="14" font-weight="700" fill="#234E70" font-family="Arial">bottom leg</text>',
     ])
 
 
 @scene("h2")
 def _():
+    # Supine heel slide: one leg stays straight; the other heel slides on the
+    # bed toward the buttocks. No resistance band.
     return "".join([
-        bed(70, 260, 460),
-        head(140, 214, look="side"),
-        f'<rect x="168" y="214" width="150" height="36" rx="14" fill="{SHIRT}"/>',
-        limb(310, 232, 430, 232, PANTS, 16),
-        foot(444, 236, "right"),
-        limb(310, 232, 360, 210, MOVE, 16),
-        limb(360, 210, 330, 246, MOVE, 16),
-        foot(322, 250, "left"),
-        arrow(430, 210, 340, 210),
+        bed(60, 268, 480),
+        f'<rect x="78" y="214" width="70" height="26" rx="10" fill="#E2E8F0"/>',
+        head(112, 196, look="front"),
+        f'<rect x="150" y="200" width="120" height="52" rx="18" fill="{SHIRT}"/>',
+        # straight resting leg
+        limb(270, 236, 400, 236, PANTS, 18),
+        limb(400, 236, 500, 236, PANTS, 16),
+        foot(516, 240, "right"),
+        # sliding leg: hip -> bent knee -> heel pulled back toward hip
+        limb(270, 220, 360, 188, MOVE, 18),
+        limb(360, 188, 300, 246, MOVE, 18),
+        f'<ellipse cx="292" cy="250" rx="16" ry="8" fill="{MOVE}"/>',  # heel on the bed
+        f'<path d="M470 214 C430 214, 380 230, 310 246" fill="none" stroke="{ARROW}" stroke-width="4"/>',
+        f'<polygon points="310,246 322,236 324,252" fill="{ARROW}"/>',
+        f'<text x="430" y="198" font-size="14" font-weight="700" fill="#0F766E" font-family="Arial">heel slides in</text>',
+        f'<text x="470" y="258" font-size="13" fill="#234E70" font-family="Arial">other leg straight</text>',
     ])
 
 
@@ -1159,15 +1298,24 @@ def _():
 
 @scene("k9")
 def _():
+    # Supine straight-leg raise: person is on the BACK, face up. Uninvolved
+    # knee is bent with the foot flat; the other leg stays straight and lifts.
     return "".join([
-        bed(70, 260, 460),
-        head(140, 214, look="side"),
-        f'<rect x="168" y="214" width="150" height="36" rx="14" fill="{SHIRT}"/>',
-        limb(310, 232, 360, 200, PANTS, 16),
-        limb(360, 200, 360, 246, PANTS, 16),
-        limb(310, 232, 430, 190, MOVE, 16),
-        foot(444, 186, "right"),
-        arrow(400, 220, 440, 180),
+        bed(60, 268, 480),
+        f'<rect x="78" y="214" width="70" height="26" rx="10" fill="#E2E8F0"/>',
+        head(112, 188, look="front"),
+        f'<rect x="150" y="196" width="130" height="56" rx="18" fill="{SHIRT}"/>',
+        f'<text x="215" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#ECFDF5" font-family="Arial">BACK</text>',
+        # bent uninvolved leg, foot flat
+        limb(280, 236, 340, 200, PANTS, 18),
+        limb(340, 200, 340, 250, PANTS, 16),
+        foot(352, 254, "right"),
+        # straight involved leg lifting
+        limb(280, 220, 420, 168, MOVE, 18),
+        limb(420, 168, 500, 140, MOVE, 16),
+        foot(516, 134, "right"),
+        arrow(430, 190, 500, 130),
+        f'<text x="360" y="258" font-size="13" fill="#234E70" font-family="Arial">bent knee, foot flat</text>',
     ])
 
 
@@ -1358,14 +1506,20 @@ def _():
 def _():
     return "".join([
         counter(400),
-        head(280, 88),
-        torso(280, 112),
-        limb(258, 128, 390, 200, SKIN),
-        limb(302, 128, 390, 200, SKIN),
-        limb(266, 190, 262, 278, PANTS, 18),
-        limb(294, 190, 330, 210, MOVE, 18),
-        foot(262, 288, "front"),
-        arrow(280, 160, 280, 120),
+        head(270, 78),
+        torso(270, 102, 58, 84),
+        limb(246, 122, 390, 196, SKIN, 16),
+        limb(294, 122, 390, 196, SKIN, 16),
+        hand(400, 200),
+        # stance leg planted on the floor
+        limb(258, 186, 250, 268, PANTS, 20),
+        foot(250, 282, "front"),
+        # opposite foot clearly lifted off the floor
+        limb(286, 186, 330, 214, MOVE, 18),
+        limb(330, 214, 318, 248, MOVE, 16),
+        f'<ellipse cx="318" cy="256" rx="14" ry="8" fill="{MOVE}"/>',
+        f'<text x="250" y="308" text-anchor="middle" font-size="13" font-weight="700" fill="#234E70" font-family="Arial">standing leg</text>',
+        f'<text x="350" y="248" font-size="13" font-weight="700" fill="#C45F16" font-family="Arial">lifted foot</text>',
     ])
 
 
@@ -1789,7 +1943,8 @@ def main():
         if not fn:
             missing.append(eid)
             continue
-        (OUT / f"{eid}.svg").write_text(svg_wrap(ex["name"].encode("utf-8").decode("unicode_escape") if "\\u" in ex["name"] else ex["name"], fn()))
+        name = ex["name"].encode("utf-8").decode("unicode_escape") if "\\u" in ex["name"] else ex["name"]
+        (OUT / f"{eid}.svg").write_text(svg_wrap(name, fn(), POSITIONS.get(eid, "")))
     print("wrote", len(list(OUT.glob("*.svg"))), "missing", missing)
 
 
