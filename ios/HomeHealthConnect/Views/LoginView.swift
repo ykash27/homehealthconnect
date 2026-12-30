@@ -3,8 +3,8 @@ import SwiftUI
 struct LoginView: View {
     @EnvironmentObject var store: AppStore
     @State private var role: UserRole = .clinician
-    @State private var email = "demo@homehealthconnect.io"
-    @State private var password = "demo1234"
+    @State private var email = ""
+    @State private var password = ""
 
     var body: some View {
         ScrollView {
@@ -21,7 +21,7 @@ struct LoginView: View {
                     Text("HomeHealth Connect")
                         .font(.system(size: 24, weight: .black))
                         .foregroundStyle(HH.text)
-                    Text("HIPAA-Compliant Home Health Platform")
+                    Text("Account sign-in required")
                         .font(.system(size: 12))
                         .foregroundStyle(HH.textMid)
                 }
@@ -68,14 +68,22 @@ struct LoginView: View {
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(HH.border))
                     .foregroundStyle(HH.text)
 
-                PrimaryButton(title: "Sign In →") { store.login(role) }
+                PrimaryButton(title: "Sign In →") {
+                    Task { await store.login(email: email, password: password) }
+                }
                     .accessibilityIdentifier("sign-in")
 
-                Text("DEMO MODE — NO ACCOUNT NEEDED")
+                if let loginError = store.loginError {
+                    Text(loginError)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundStyle(HH.amber)
+                }
+
+                Text("SIGN IN WITH AN ASSIGNED ACCOUNT")
                     .font(.system(size: 10, weight: .bold))
                     .tracking(0.6)
                     .foregroundStyle(HH.teal)
-                Text("🔒 HIPAA · BAA AVAILABLE · SOC 2 TYPE II")
+                Text("Not HIPAA compliant. A BAA is not in place.")
                     .font(.system(size: 10, weight: .semibold))
                     .foregroundStyle(HH.textDim)
             }

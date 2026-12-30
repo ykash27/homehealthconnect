@@ -1466,152 +1466,8 @@ const DX_TEMPLATES = [
   { id: "dx17", name: "TBI / Head Injury", icon: "\u{1F9E0}", color: "#EC4899", exs: ["c1", "c4", "b2", "b3", "n1", "br1", "c5", "tr1"], notes: "Cognitive and physical deficits addressed simultaneously. Fatigue management critical." },
   { id: "dx18", name: "Wrist Fracture (Colles')", icon: "\u270B", color: "#2D7EF8", exs: ["w1", "w2", "w5", "w6", "el1", "el2", "w4", "w7"], notes: "Initiate early ROM after cast removal. Edema management throughout. Progress grip last." }
 ];
-const PATIENTS_DB = [
-  {
-    id: "p1",
-    name: "Maria Santos",
-    age: 68,
-    dob: "1958-03-12",
-    phone: "(305) 555-0142",
-    addr: "842 SW 23rd Ave, Miami, FL 33135",
-    lat: 25.762,
-    lng: -80.213,
-    emergency: { name: "Carlos Santos (Son)", phone: "(305) 555-0199" },
-    insurance: "Medicare Part A",
-    insuranceId: "1EG4-TE5-MK72",
-    physician: "Dr. Elena Reyes",
-    physicianPhone: "(305) 555-2100",
-    cond: "Post-Hip Replacement (Right THA)",
-    risk: "high",
-    adh: 42,
-    agencyId: "ag1",
-    clinicianId: "c1",
-    hep: ["h2", "h1", "a1", "k1", "b2"],
-    dx: "Post-THA",
-    allergies: "Penicillin, Sulfa drugs",
-    precautions: "Hip precautions: No flexion >90\xB0. Fall risk HIGH. WBAT.",
-    notes: "Patient lives alone. Daughter visits weekends. Home has 3 steps at entrance.",
-    vitals: { bp: "132/84", hr: "72", o2: "97%", weight: "154 lbs" },
-    files: [
-      { id: "f1", name: "Discharge Summary.pdf", type: "pdf", size: "1.2 MB", date: "2026-05-10", category: "Discharge" },
-      { id: "f2", name: "Initial Eval Report.pdf", type: "pdf", size: "890 KB", date: "2026-05-11", category: "Evaluation" },
-      { id: "f3", name: "X-Ray Report.pdf", type: "pdf", size: "2.1 MB", date: "2026-05-08", category: "Imaging" },
-      { id: "f4", name: "Insurance Auth.pdf", type: "pdf", size: "340 KB", date: "2026-05-09", category: "Insurance" },
-      { id: "f5", name: "HEP Handout.pdf", type: "pdf", size: "560 KB", date: "2026-05-12", category: "HEP" }
-    ],
-    visits: [{ date: dAgo(6), type: "soc", status: "approved" }, { date: dAgo(3), type: "followup", status: "approved" }],
-    // Scheduling
-    scheduleFreq: "2w4",
-    scheduleDays: ["Mon", "Thu"],
-    scheduleStartDate: "2026-05-11"
-  },
-  {
-    id: "p2",
-    name: "James Okafor",
-    age: 55,
-    dob: "1971-07-25",
-    phone: "(305) 555-0387",
-    addr: "1120 NW 14th St, Miami, FL 33136",
-    lat: 25.797,
-    lng: -80.213,
-    emergency: { name: "Amara Okafor (Wife)", phone: "(305) 555-0400" },
-    insurance: "Medicare Part B",
-    insuranceId: "2FH5-UK6-NL83",
-    physician: "Dr. Michael Kim",
-    physicianPhone: "(305) 555-3300",
-    cond: "CVA / Left Hemiplegia",
-    risk: "medium",
-    adh: 71,
-    agencyId: "ag1",
-    clinicianId: "c1",
-    hep: ["c1", "b2", "b3", "w2"],
-    dx: "CVA / Stroke",
-    allergies: "None known",
-    precautions: "Fall risk MODERATE. Left side weakness.",
-    notes: "Right-hand dominant. Good engagement. Motivated patient.",
-    vitals: { bp: "128/78", hr: "68", o2: "98%", weight: "182 lbs" },
-    files: [
-      { id: "f6", name: "Stroke Discharge.pdf", type: "pdf", size: "1.8 MB", date: "2026-05-05", category: "Discharge" },
-      { id: "f7", name: "MRI Report.pdf", type: "pdf", size: "3.2 MB", date: "2026-05-04", category: "Imaging" },
-      { id: "f8", name: "OT Eval.pdf", type: "pdf", size: "720 KB", date: "2026-05-06", category: "Evaluation" }
-    ],
-    visits: [{ date: dAgo(5), type: "eval", status: "approved" }, { date: dAgo(2), type: "followup", status: "pending" }],
-    scheduleFreq: "3w6",
-    scheduleDays: ["Mon", "Wed", "Fri"],
-    scheduleStartDate: "2026-05-06"
-  },
-  {
-    id: "p3",
-    name: "Dorothy Chen",
-    age: 74,
-    dob: "1952-11-04",
-    phone: "(305) 555-0521",
-    addr: "3355 Bird Rd, Miami, FL 33133",
-    lat: 25.745,
-    lng: -80.277,
-    emergency: { name: "Linda Chen (Daughter)", phone: "(305) 555-0600" },
-    insurance: "Humana PPO",
-    insuranceId: "HUM-2024-88421",
-    physician: "Dr. Sarah Wong",
-    physicianPhone: "(305) 555-4400",
-    cond: "Parkinson's Disease (Stage 2)",
-    risk: "low",
-    adh: 88,
-    agencyId: "ag1",
-    clinicianId: "c2",
-    hep: ["b2", "b3", "tr1", "c1", "br1"],
-    dx: "Parkinson's",
-    allergies: "Codeine",
-    precautions: "Freezing episodes possible. Cueing strategies needed.",
-    notes: "Very motivated. Participates in tai chi 2x/week.",
-    vitals: { bp: "118/72", hr: "64", o2: "99%", weight: "128 lbs" },
-    files: [
-      { id: "f9", name: "Neurology Report.pdf", type: "pdf", size: "1.1 MB", date: "2026-04-20", category: "Specialist" },
-      { id: "f10", name: "Parkinson's Care Plan.pdf", type: "pdf", size: "645 KB", date: "2026-05-01", category: "Care Plan" }
-    ],
-    visits: [{ date: dAgo(6), type: "soc", status: "approved" }, { date: dAgo(4), type: "followup", status: "approved" }],
-    scheduleFreq: "2w8",
-    scheduleDays: ["Tue", "Thu"],
-    scheduleStartDate: "2026-05-05"
-  },
-  {
-    id: "p4",
-    name: "Robert Dziedzic",
-    age: 80,
-    dob: "1946-02-18",
-    phone: "(305) 555-0618",
-    addr: "510 Coral Way, Miami, FL 33134",
-    lat: 25.755,
-    lng: -80.248,
-    emergency: { name: "Anna Dziedzic (Wife)", phone: "(305) 555-0700" },
-    insurance: "Medicare Part A",
-    insuranceId: "3JK7-MN8-OP94",
-    physician: "Dr. Carlos Mendez",
-    physicianPhone: "(305) 555-5500",
-    cond: "Hip Fracture Post-ORIF",
-    risk: "high",
-    adh: 55,
-    agencyId: "ag1",
-    clinicianId: "c3",
-    hep: ["h2", "a1", "k1", "b2", "b3"],
-    dx: "Hip Fracture (ORIF)",
-    allergies: "Aspirin, Latex",
-    precautions: "WBAT right hip. Fall risk HIGH. Cardiac history.",
-    notes: "Lives with wife. Two-story home \u2014 sleeping on first floor.",
-    vitals: { bp: "145/90", hr: "76", o2: "95%", weight: "201 lbs" },
-    files: [
-      { id: "f11", name: "ORIF Discharge.pdf", type: "pdf", size: "2.0 MB", date: "2026-05-12", category: "Discharge" },
-      { id: "f12", name: "Surgical Report.pdf", type: "pdf", size: "1.5 MB", date: "2026-05-08", category: "Surgical" },
-      { id: "f13", name: "Home Safety Eval.pdf", type: "pdf", size: "480 KB", date: "2026-05-14", category: "Evaluation" },
-      { id: "f14", name: "DME Order.pdf", type: "pdf", size: "220 KB", date: "2026-05-13", category: "Orders" }
-    ],
-    visits: [{ date: dAgo(5), type: "eval", status: "approved" }, { date: dAgo(2), type: "followup", status: "approved" }],
-    scheduleFreq: "2w4",
-    scheduleDays: ["Mon", "Thu"],
-    scheduleStartDate: "2026-05-13"
-  }
-];
-const CLINICIANS = [
+let PATIENTS_DB = [];
+let CLINICIANS = [
   {
     id: "c1",
     name: "Dr. Aisha Patel",
@@ -1643,30 +1499,13 @@ const CLINICIANS = [
     customRates: { ag1: { soc: 120, eval: 110, followup: 80, cosign: 42, nonvisit: 32, otdc: 105 } }
   }
 ];
-const AGENCIES = [
+let AGENCIES = [
   { id: "ag1", name: "SunCare Home Health", logo: "\u2600\uFE0F", plan: "growth", city: "Miami, FL", invoicePeriod: "biweekly" },
   { id: "ag2", name: "Pacific Recovery Group", logo: "\u{1F30A}", plan: "enterprise", city: "San Diego, CA", invoicePeriod: "monthly" }
 ];
 const DEF_RATES = { ag1: { soc: 125, eval: 115, followup: 80, cosign: 42, nonvisit: 32, otdc: 108 } };
-const INIT_VISITS = [
-  { id: "v1", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "soc", date: dAgo(6), status: "approved", notes: "Initial SOC" },
-  { id: "v2", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "eval", date: dAgo(5), status: "approved", notes: "Eval completed" },
-  { id: "v3", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dAgo(3), status: "approved", notes: "Progress noted" },
-  { id: "v4", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "followup", date: dAgo(2), status: "pending", notes: "" },
-  { id: "v5", clinicianId: "c2", patientId: "p3", agencyId: "ag1", type: "soc", date: dAgo(6), status: "approved", notes: "SOC Parkinson's" },
-  { id: "v6", clinicianId: "c2", patientId: "p3", agencyId: "ag1", type: "followup", date: dAgo(4), status: "approved", notes: "" },
-  { id: "v7", clinicianId: "c3", patientId: "p4", agencyId: "ag1", type: "eval", date: dAgo(5), status: "approved", notes: "Eval post-ORIF" },
-  { id: "v8", clinicianId: "c3", patientId: "p4", agencyId: "ag1", type: "followup", date: dAgo(2), status: "approved", notes: "" },
-  { id: "v9", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dFwd(1), status: "scheduled", notes: "" },
-  { id: "v10", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "followup", date: dFwd(3), status: "scheduled", notes: "" },
-  { id: "v11", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dFwd(5), status: "scheduled", notes: "" },
-  { id: "v12", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "cosign", date: dFwd(6), status: "scheduled", notes: "" }
-];
-const INIT_REFERRALS = [
-  { id: "r1", name: "Gloria Reyes", age: 71, dx: "Post-TKA rehabilitation \u2013 right knee. Limited ROM, pain 6/10. Gait training, ADL retraining needed.", insurance: "Medicare A", urgency: "high", lat: 25.782, lng: -80.192, addr: "842 SW 23rd Ave, Miami, FL", sentBy: "Miami General", sentAt: "2h ago", status: "open", agencyId: "ag1" },
-  { id: "r2", name: "Arthur Mbeki", age: 58, dx: "CVA ischemic \u2013 left hemiplegia. UE strengthening, cognitive ADL retraining.", insurance: "Medicare B", urgency: "high", lat: 25.797, lng: -80.213, addr: "1120 NW 14th St, Miami, FL", sentBy: "Jackson Memorial", sentAt: "5h ago", status: "open", agencyId: "ag1" },
-  { id: "r3", name: "Sandra Kim", age: 62, dx: "Shoulder replacement (TSA right). PROM per protocol, sling education, ADL mod.", insurance: "Blue Cross", urgency: "medium", lat: 25.755, lng: -80.205, addr: "720 Sunset Dr, Miami, FL", sentBy: "Mount Sinai", sentAt: "1d ago", status: "open", agencyId: "ag1" }
-];
+let INIT_VISITS = [];
+let INIT_REFERRALS = [];
 const Ico = ({ n, s = 20, c = "currentColor" }) => {
   const d = {
     home: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" }), /* @__PURE__ */ React.createElement("polyline", { points: "9,22 9,12 15,12 15,22" })),

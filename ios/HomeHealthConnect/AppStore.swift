@@ -15,6 +15,8 @@ final class AppStore: ObservableObject {
     @Published var messages: [ChatMessage]
     @Published var appointments: [PatientAppointment]
     @Published var toast: String?
+    @Published var loginError: String?
+    private var token: String?
 
     init() {
         let seed = SeedLoader.load()
@@ -24,21 +26,73 @@ final class AppStore: ObservableObject {
         self.referrals = seed.referrals
         self.agencyRates = seed.defaultRates["ag1"] ?? [:]
         self.invoicePeriod = seed.agencies.first(where: { $0.id == "ag1" })?.invoicePeriod ?? "biweekly"
-        self.messages = [ChatMessage(from: "c1", text: "How is your hip feeling today?", time: "9:10 AM")]
+        self.messages = []
         self.appointments = [
             PatientAppointment(type: "OT Visit – Dr. Patel", date: "May 19", time: "10:00 AM", loc: "Home Visit"),
             PatientAppointment(type: "Doctor – Dr. Reyes", date: "May 21", time: "2:00 PM", loc: "St. Luke's Clinic"),
             PatientAppointment(type: "OT Visit – Dr. Patel", date: "May 24", time: "11:00 AM", loc: "Home Visit")
         ]
-        applyLaunchArguments()
     }
 
     var clinician: Clinician { seed.clinicians[0] }
-    var patientUser: Patient { patients[0] }
+    var patientUser: Patient {
+        patients.first ?? Patient(
+            id: "",
+            name: "No patient record",
+            age: 0,
+            dob: "",
+            phone: "",
+            addr: "",
+            lat: 0,
+            lng: 0,
+            emergency: EmergencyContact(name: "", phone: ""),
+            insurance: "",
+            insuranceId: "",
+            physician: "",
+            physicianPhone: "",
+            cond: "",
+            risk: "low",
+            adh: 0,
+            agencyId: "",
+            clinicianId: "",
+            hep: [],
+            dx: "",
+            allergies: "",
+            precautions: "",
+            notes: "",
+            vitals: Vitals(bp: "", hr: "", o2: "", weight: ""),
+            files: [],
+            visits: []
+        )
+    }
     var today: String { seed.today }
 
-    func login(_ role: UserRole) { self.role = role }
-    func logout() { role = nil }
+    func login(email: String, password: String) async {
+        loginError = nil
+        do {
+            let result = try await APIClient.login(email: email, password: password)
+            let boot = try await APIClient.bootstrap(token: result.token)
+            token = result.token
+            patients = boot.patients
+            visits = boot.visits
+            referrals = boot.referrals
+            role = UserRole(rawValue: result.role)
+        } catch {
+            loginError = error.localizedDescription
+        }
+    }
+
+    func logout() {
+        let current = token
+        token = nil
+        role = nil
+        patients = []
+        visits = []
+        referrals = []
+        if let current {
+            Task { await APIClient.logout(token: current) }
+        }
+    }
 
     func patient(_ id: String) -> Patient? { patients.first { $0.id == id } }
     func clinicianNamed(_ id: String) -> Clinician? { seed.clinicians.first { $0.id == id } }
@@ -56,6 +110,12 @@ final class AppStore: ObservableObject {
             patients[idx].hep.removeAll { $0 == exerciseId }
         } else {
             patients[idx].hep.append(exerciseId)
+        }
+        let hep = patients[idx].hep
+        if let token {
+            Task {
+                try? await APIClient.saveHEP(token: token, patientId: patientId, hep: hep)
+            }
         }
     }
 

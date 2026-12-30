@@ -67,7 +67,7 @@ struct SuperAdminView: View {
 
     private var platform: some View {
         VStack(spacing: 12) {
-            platformRow("lock.fill", "HIPAA & Compliance", "BAA, audit logs, encryption")
+            platformRow("lock.fill", "Security status", "Not HIPAA compliant. BAA still required.")
             platformRow("creditcard.fill", "Billing Engine", "Stripe, biweekly & monthly invoices")
             platformRow("brain.head.profile", "AI Risk Model", "Adherence, readmission alerts")
             platformRow("antenna.radiowaves.left.and.right", "EHR Integrations", "Epic, Cerner, MatrixCare")
