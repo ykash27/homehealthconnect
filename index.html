@@ -392,7 +392,6 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
       <a class="nav-a" href="#hipaa">Security</a>
       <a class="nav-a" href="#legal">Legal</a>
       <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">☀️</button>
-      <a class="nav-a nav-cta" href="https://calendly.com/ykash27/30min" target="_blank" rel="noopener">📅 Book a Demo</a>
       <button class="nav-a" onclick="launchApp('clinician')" style="color:var(--teal);font-weight:700">Try Demo →</button>
     </div>
     <button class="hamburger" onclick="openDrawer()" aria-label="Menu">
@@ -427,7 +426,6 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
   <p class="hero-sub">Connect your patients, clinicians, staffing, and admin on one secure platform — with digital referrals, drag-and-drop scheduling, photo HEP catalog, patient file directory, and automatic invoicing.</p>
   <div class="hero-actions">
     <button class="btn-primary" onclick="launchApp('clinician')">Launch Platform →</button>
-    <a class="btn-ghost" href="https://calendly.com/ykash27/30min" target="_blank" rel="noopener">📅 Book a Demo</a>
     <a class="btn-ghost" href="#login">Sign In by Role</a>
   </div>
   <div class="stats-strip reveal">
@@ -655,7 +653,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         <div class="price-amount" style="color:var(--text)">$699<span>/mo</span></div>
         <div class="price-limits"><div class="price-limit">Up to 5 clinicians</div><div class="price-limit">Up to 25 active patients</div></div>
         <ul class="price-feats"><li>Patient portal (HEP + schedule + messaging)</li><li>Clinician dashboard + exercise catalog</li><li>Agency admin panel</li><li>Digital referral module</li><li>Adherence tracking & reporting</li><li>Email support (48h response)</li><li>HIPAA BAA included</li></ul>
-        <button class="price-btn" style="background:var(--teal-d);color:var(--teal);border:1px solid var(--teal)" onclick="window.open('https://calendly.com/ykash27/30min','_blank')">Get Started</button>
+        <button class="price-btn" style="background:var(--teal-d);color:var(--teal);border:1px solid var(--teal)" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">Get Started</button>
       </div>
       <div class="price-card featured" style="--pt-c:var(--blue)">
         <div class="price-badge">Most Popular</div>
@@ -663,7 +661,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         <div class="price-amount" style="color:var(--text)">$1,499<span>/mo</span></div>
         <div class="price-limits"><div class="price-limit" style="--pt-c:var(--blue)">Up to 15 clinicians</div><div class="price-limit" style="--pt-c:var(--blue)">Up to 100 active patients</div></div>
         <ul class="price-feats"><li>Everything in Starter</li><li>Map-view referral routing</li><li>AI fax scanner for referrals</li><li>Drag-and-drop scheduling (all 3 views)</li><li>AI risk flagging + push alerts</li><li>Biweekly or monthly invoicing</li><li>Patient file directory</li><li>Priority chat + email support</li></ul>
-        <button class="price-btn" style="background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff" onclick="window.open('https://calendly.com/ykash27/30min','_blank')">Get Started →</button>
+        <button class="price-btn" style="background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">Get Started →</button>
       </div>
       <div class="price-card" style="--pt-c:var(--purple)">
         <div class="price-tier" style="color:var(--purple)">Enterprise</div>
@@ -737,13 +735,11 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <h2>Ready to Transform<br>Your Agency?</h2>
     <p>Start your 30-day free trial. Full platform access, no credit card required, onboarding call included.</p>
     <div class="cta-actions">
-      <a class="btn-primary" href="https://calendly.com/ykash27/30min" target="_blank" rel="noopener">📅 Book a Free Demo</a>
-      <button class="btn-ghost" onclick="window.open('https://calendly.com/ykash27/30min','_blank')">Try Live Demo →</button>
+      <button class="btn-primary" onclick="launchApp('clinician')">Launch Platform →</button>
+      <button class="btn-ghost" onclick="launchApp('clinician')">Try Live Demo →</button>
     </div>
     <div class="contact-pills">
-      <a class="contact-pill" href="https://calendly.com/ykash27/30min" target="_blank" rel="noopener">📅 Schedule a Call</a>
       <a class="contact-pill" href="mailto:yehuda@homehealthconnnect.com">📧 yehuda@homehealthconnnect.com</a>
-      <a class="contact-pill" href="tel:3233883090">📞 323-388-3090</a>
     </div>
   </div>
 </section>
@@ -776,12 +772,10 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         </div>
         <div class="footer-col">
           <h4>Company</h4>
-          <a href="https://calendly.com/ykash27/30min" target="_blank" rel="noopener">Book a Demo</a>
           <a href="#hipaa">Security & HIPAA</a>
           <a href="#legal">Legal & Compliance</a>
           <a href="#cta">Contact Us</a>
           <a href="mailto:yehuda@homehealthconnnect.com">Email Us</a>
-          <a href="tel:3233883090">323-388-3090</a>
         </div>
       </div>
     </div>
@@ -793,7 +787,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         <span class="fbadge">SOC 2 Type II</span>
         <span class="fbadge">Audit Logging</span>
       </div>
-      <div class="footer-copy">© 2026 HomeHealth Connect · yehuda@homehealthconnnect.com · 323-388-3090</div>
+      <div class="footer-copy">© 2026 HomeHealth Connect · yehuda@homehealthconnnect.com</div>
     </div>
   </div>
 </footer>
