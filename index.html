@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
-<meta name="description" content="HomeHealth Connect — HIPAA-compliant home health platform. Digital referrals, scheduling, HEP catalog, patient file directory, and automatic invoicing for home health agencies."/>
+<meta name="description" content="HomeHealth Connect home health platform. Digital referrals, scheduling, HEP catalog, patient file directory, and invoicing for home health agencies."/>
 <meta name="theme-color" content="#04080F"/>
 <meta property="og:title" content="HomeHealth Connect"/>
 <meta property="og:description" content="The platform built for home health agencies that want to grow, retain, and get paid."/>
 <meta property="og:type" content="website"/>
-<title>HomeHealth Connect — HIPAA-Compliant Home Health Platform</title>
+<title>HomeHealth Connect — Home Health Platform</title>
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -392,7 +392,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
       <a class="nav-a" href="#hipaa">Security</a>
       <a class="nav-a" href="#legal">Legal</a>
       <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">☀️</button>
-      <button class="nav-a" onclick="launchApp('clinician')" style="color:var(--teal);font-weight:700">Try Demo →</button>
+      <button class="nav-a" onclick="selectRoleClick('clinician')" style="color:var(--teal);font-weight:700">Sign In →</button>
     </div>
     <button class="hamburger" onclick="openDrawer()" aria-label="Menu">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -410,7 +410,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <a href="#pricing" onclick="closeDrawer()">Pricing</a>
     <a href="#hipaa" onclick="closeDrawer()">Security</a>
     <a href="#cta" onclick="closeDrawer()">Contact</a>
-    <button class="nav-a" onclick="launchApp('clinician');closeDrawer();" style="color:var(--teal);font-weight:700;border-bottom:none">Launch Platform →</button>
+      <button class="nav-a" onclick="selectRoleClick('clinician');closeDrawer();" style="color:var(--teal);font-weight:700;border-bottom:none">Sign In →</button>
   </div>
 </div>
 
@@ -418,20 +418,20 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
 <section class="hero">
   <div class="hero-glow"></div>
   <div class="hero-glow2"></div>
-  <div class="hero-badge"><span class="badge-dot"></span>HIPAA-Compliant · Now Available</div>
+  <div class="hero-badge"><span class="badge-dot"></span>Account sign-in · Local server required</div>
   <h1>
     <span class="h1-plain">The Platform Built for</span>
     <span class="h1-grad">Home Health Agencies.</span>
   </h1>
-  <p class="hero-sub">Connect your patients, clinicians, staffing, and admin on one secure platform — with digital referrals, drag-and-drop scheduling, HEP catalog with an image for each exercise, patient file directory, and automatic invoicing.</p>
+  <p class="hero-sub">Connect your patients, clinicians, staffing, and admin on one signed-in platform — with digital referrals, drag-and-drop scheduling, HEP catalog with an image for each exercise, patient file directory, and automatic invoicing.</p>
   <div class="hero-actions">
-    <button class="btn-primary" onclick="launchApp('clinician')">Launch Platform →</button>
-    <a class="btn-ghost" href="#login">Sign In by Role</a>
+    <button class="btn-primary" onclick="selectRoleClick('clinician')">Sign in to open the platform →</button>
+    <a class="btn-ghost" href="#login">Sign In</a>
   </div>
   <div class="stats-strip reveal">
     <div class="stat"><div class="stat-val" style="color:var(--green)">42%</div><div class="stat-lbl">Fewer Readmissions</div></div>
     <div class="stat"><div class="stat-val" style="color:var(--teal)">30–60 min</div><div class="stat-lbl">Saved Per Clinician/Day</div></div>
-    <div class="stat"><div class="stat-val" style="color:var(--blue)">$0</div><div class="stat-lbl">BAA on All Plans</div></div>
+    <div class="stat"><div class="stat-val" style="color:var(--blue)">No</div><div class="stat-lbl">BAA in place yet</div></div>
     <div class="stat"><div class="stat-val" style="color:var(--purple)">5</div><div class="stat-lbl">Roles, One Platform</div></div>
   </div>
 </section>
@@ -463,7 +463,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <div class="reveal">
       <span class="sec-tag">The Solution</span>
       <h2 class="sec-title">One Platform.<br><span class="h1-grad">Every Answer.</span></h2>
-      <p class="sec-sub">HomeHealth Connect replaces faxes, spreadsheets, and phone calls with a single HIPAA-compliant system your whole team uses every day.</p>
+      <p class="sec-sub">HomeHealth Connect is being built so agencies can replace faxes, spreadsheets, and phone calls with one signed-in system. It is not represented as HIPAA compliant.</p>
     </div>
     <div class="sol-grid reveal reveal-d1">
       <div class="sol-card" style="--sol-color:var(--blue);--sol-bg:var(--blue-d)">
@@ -506,7 +506,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <div class="reveal sec-center">
       <span class="sec-tag">Platform Access</span>
       <h2 class="sec-title">Sign In to Your Portal</h2>
-      <p class="sec-sub">Select your role and sign in — or tap Launch Platform to explore with demo data. No account needed to try.</p>
+      <p class="sec-sub">Sign in with an assigned account. The portal opens only after the server checks the password.</p>
     </div>
     <div class="login-grid reveal reveal-d1">
       <div class="login-left">
@@ -517,7 +517,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         <div class="role-pill" onclick="selectRoleClick('staffing')"><div class="role-ico" style="background:rgba(13,200,164,.15)">📋</div><div><div class="role-pill-name">Staffing Coordinator</div><div class="role-pill-desc">Referrals, AI fax scanner, map view</div></div></div>
         <div class="role-pill" onclick="selectRoleClick('clinician')"><div class="role-ico" style="background:rgba(245,158,11,.15)">👩‍⚕️</div><div><div class="role-pill-name">Clinician / COTA</div><div class="role-pill-desc">Schedule, HEP, multi-agency, pay</div></div></div>
         <div class="role-pill" onclick="selectRoleClick('patient')"><div class="role-ico" style="background:rgba(16,185,129,.15)">💙</div><div><div class="role-pill-name">Patient</div><div class="role-pill-desc">Exercises, schedule, messages</div></div></div>
-        <div class="demo-note"><div class="demo-note-title">🎯 Demo Mode — No Account Needed</div><div class="demo-note-body">Select any role and click Sign In to explore the full platform with realistic sample data. All five portals are fully functional.</div></div>
+        <div class="demo-note"><div class="demo-note-title">Account sign-in</div><div class="demo-note-body">Sign in with an assigned account. The portal opens only after the server checks the password and returns the records that account is allowed to see.</div></div>
       </div>
       <div class="login-card" id="loginCard">
         <h3>Sign In</h3>
@@ -529,10 +529,11 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
           <button class="role-tab" id="tab-clinician" onclick="selectRole('clinician')">👩‍⚕️<br>Clinician</button>
           <button class="role-tab full-width active" id="tab-patient" onclick="selectRole('patient')">💙  Patient Portal</button>
         </div>
-        <div class="field"><label>Email Address</label><input type="email" id="emailIn" placeholder="your@email.com" value="demo@homehealthconnect.io" autocomplete="email"/></div>
-        <div class="field"><label>Password</label><input type="password" id="passIn" placeholder="••••••••" value="demo1234" autocomplete="current-password"/></div>
+        <div class="field"><label>Email Address</label><input type="email" id="emailIn" placeholder="your@email.com" autocomplete="email"/></div>
+        <div class="field"><label>Password</label><input type="password" id="passIn" placeholder="••••••••" autocomplete="current-password"/></div>
         <button class="login-btn" onclick="handleLogin()">Sign In →</button>
-        <div class="hipaa-badge">🔒 HIPAA COMPLIANT · BAA AVAILABLE · SOC 2 TYPE II</div>
+        <div id="loginError" style="display:none;color:#b42318;font-size:13px;margin-top:10px"></div>
+        <div class="hipaa-badge">Account sign-in required. Patient records are not stored in this page.</div>
         <div class="trial-link">No account? <a href="#cta">Start free 14-day trial →</a></div>
       </div>
     </div>
@@ -627,7 +628,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
         <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--surf);border-radius:12px;margin-bottom:12px">
           <div>
             <div style="font-size:15px;font-weight:700;color:var(--text)">Messaging + Scheduling + HEP + Referrals + File Directory + Invoicing + Patient Portal + AI Fax Scanner</div>
-            <div style="font-size:12px;color:var(--text-mid);margin-top:4px">One HIPAA-compliant platform · BAA included · 30-day free trial · One login for your whole team</div>
+            <div style="font-size:12px;color:var(--text-mid);margin-top:4px">One signed-in platform · BAA not yet available · Account required</div>
           </div>
           <div style="text-align:right;margin-left:20px">
             <div style="font-size:24px;font-weight:900;color:var(--green);white-space:nowrap">$1,499/mo</div>
@@ -645,14 +646,14 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <div class="reveal sec-center">
       <span class="sec-tag">Pricing</span>
       <h2 class="sec-title">Simple. Transparent. Scalable.</h2>
-      <p class="sec-sub">Flat monthly fee per agency. No per-visit charges. HIPAA BAA included on every plan. Cancel anytime.</p>
+      <p class="sec-sub">Flat monthly fee per agency. No per-visit charges. A BAA is not included because none has been signed. Cancel anytime.</p>
     </div>
     <div class="pricing-grid reveal reveal-d1">
       <div class="price-card" style="--pt-c:var(--teal)">
         <div class="price-tier" style="color:var(--teal)">Starter</div>
         <div class="price-amount" style="color:var(--text)">$699<span>/mo</span></div>
         <div class="price-limits"><div class="price-limit">Up to 5 clinicians</div><div class="price-limit">Up to 25 active patients</div></div>
-        <ul class="price-feats"><li>Patient portal (HEP + schedule + messaging)</li><li>Clinician dashboard + exercise catalog</li><li>Agency admin panel</li><li>Digital referral module</li><li>Adherence tracking & reporting</li><li>Email support (48h response)</li><li>HIPAA BAA included</li></ul>
+        <ul class="price-feats"><li>Patient portal (HEP + schedule + messaging)</li><li>Clinician dashboard + exercise catalog</li><li>Agency admin panel</li><li>Digital referral module</li><li>Adherence tracking & reporting</li><li>Email support (48h response)</li><li>BAA not yet available</li></ul>
         <button class="price-btn" style="background:var(--teal-d);color:var(--teal);border:1px solid var(--teal)" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">Get Started</button>
       </div>
       <div class="price-card featured" style="--pt-c:var(--blue)">
@@ -685,16 +686,16 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
   <div class="container">
     <div class="reveal">
       <span class="sec-tag">Security & Compliance</span>
-      <h2 class="sec-title">HIPAA Built In.<br><span class="h1-grad">Not Bolted On.</span></h2>
-      <p class="sec-sub">Every layer of HomeHealth Connect is designed for HIPAA compliance from day one — from the database to push notifications.</p>
+      <h2 class="sec-title">Security controls<br><span class="h1-grad">that are actually in place.</span></h2>
+      <p class="sec-sub">The local application server requires an account, returns only the records that account may see, and writes an audit log. This product is not HIPAA compliant. A signed BAA, a hosted database, and a compliance review are still required.</p>
     </div>
     <div class="hipaa-grid reveal reveal-d1">
-      <div class="hipaa-card" style="--hc:var(--green)"><h4>Business Associate Agreement (BAA)</h4><p>Signed at account creation on every plan. Your agency is covered before the first patient record is entered. No negotiation, no extra cost.</p></div>
-      <div class="hipaa-card" style="--hc:var(--teal)"><h4>End-to-End Encryption</h4><p>All PHI encrypted at rest (AES-256) and in transit (TLS 1.3). Patient files in the document directory are encrypted in Supabase Storage. No exceptions.</p></div>
-      <div class="hipaa-card" style="--hc:var(--blue)"><h4>Role-Based Access Control</h4><p>Patients see only their own data. Clinicians see only their caseload. Admins see only their agency. Enforced at the database level — not just the application.</p></div>
-      <div class="hipaa-card" style="--hc:var(--purple)"><h4>Full Audit Logging</h4><p>Every login, data access, record creation, update, and deletion is timestamped and logged with user ID — ready for compliance review at any time.</p></div>
-      <div class="hipaa-card" style="--hc:var(--amber)"><h4>Notification Safety</h4><p>Push and email alerts never contain PHI. Notifications say "You have a new message" — never the content itself. HIPAA-safe communication by design.</p></div>
-      <div class="hipaa-card" style="--hc:var(--green)"><h4>Agency Privacy Isolation</h4><p>Agencies cannot see each other's patients, clinicians, or data — even if a clinician works for multiple agencies. Isolation enforced at Supabase Row Level Security.</p></div>
+      <div class="hipaa-card" style="--hc:var(--green)"><h4>Business Associate Agreement (BAA)</h4><p>No BAA is offered or signed. A BAA with each vendor that stores patient data is still required before real patient records are used.</p></div>
+      <div class="hipaa-card" style="--hc:var(--teal)"><h4>Encryption</h4><p>The live domain can use HTTPS. The local server stores records in a permission-restricted database file. AES-256 encryption at rest and Supabase Storage are not in place.</p></div>
+      <div class="hipaa-card" style="--hc:var(--blue)"><h4>Role-Based Access Control</h4><p>The local server checks the signed-in account before returning patient records. Patients see their own record. Clinicians see their assigned patients. Admins see their agency.</p></div>
+      <div class="hipaa-card" style="--hc:var(--purple)"><h4>Audit Logging</h4><p>The local server records sign-in, sign-out, record reads, denied access, and HEP updates with the account and time. Agency admins can read that log.</p></div>
+      <div class="hipaa-card" style="--hc:var(--amber)"><h4>What is not claimed</h4><p>Push notifications, email alerts, and document storage are not implemented as HIPAA safeguards. Do not enter real patient information until the remaining legal and operational requirements are met.</p></div>
+      <div class="hipaa-card" style="--hc:var(--green)"><h4>Hosted storage</h4><p>The current Vercel project has no database and no environment secrets. Hosted patient-record storage is not available until those are provided.</p></div>
     </div>
     <div class="compare-wrap reveal">
       <h3>HomeHealth Connect vs. Legacy Systems</h3>
@@ -711,7 +712,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
           <tr><td>Multi-agency clinician view</td><td class="yes">✓ Yes</td><td class="no">✗ No</td></tr>
           <tr><td>Patient app with messaging</td><td class="yes">✓ Yes</td><td class="no">✗ No</td></tr>
           <tr><td>AI adherence monitoring & risk alerts</td><td class="yes">✓ Yes</td><td class="no">✗ No</td></tr>
-          <tr><td>HIPAA BAA included</td><td class="yes">✓ Yes</td><td class="maybe">Varies</td></tr>
+          <tr><td>HIPAA BAA included</td><td class="no">✗ Not yet</td><td class="maybe">Varies</td></tr>
         </tbody>
       </table>
     </div>
@@ -735,8 +736,8 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     <h2>Ready to Transform<br>Your Agency?</h2>
     <p>Start your 30-day free trial. Full platform access, no credit card required, onboarding call included.</p>
     <div class="cta-actions">
-      <button class="btn-primary" onclick="launchApp('clinician')">Launch Platform →</button>
-      <button class="btn-ghost" onclick="launchApp('clinician')">Try Live Demo →</button>
+      <button class="btn-primary" onclick="selectRoleClick('clinician')">Sign in to open the platform →</button>
+      <button class="btn-ghost" onclick="selectRoleClick('patient')">Patient sign-in →</button>
     </div>
     <div class="contact-pills">
       <a class="contact-pill" href="mailto:yehuda@homehealthconnnect.com">📧 yehuda@homehealthconnnect.com</a>
@@ -753,7 +754,7 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
           <div class="logo-mark" style="width:34px;height:34px;border-radius:9px;font-size:15px">⚕️</div>
         </div>
         <span class="logo-name">HomeHealth Connect</span>
-        <p>HIPAA-compliant home health platform for agencies that want to grow, retain, and get paid.</p>
+        <p>Home health platform for agencies. Not represented as HIPAA compliant.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
@@ -782,11 +783,10 @@ footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 48p
     </div>
     <div class="footer-bottom">
       <div class="footer-badges">
-        <span class="fbadge">HIPAA Compliant</span>
-        <span class="fbadge">BAA Available</span>
-        <span class="fbadge">AES-256</span>
-        <span class="fbadge">SOC 2 Type II</span>
-        <span class="fbadge">Audit Logging</span>
+        <span class="fbadge">Account sign-in</span>
+        <span class="fbadge">BAA not signed</span>
+        <span class="fbadge">Audit log on local server</span>
+        <span class="fbadge">Not HIPAA compliant</span>
       </div>
       <div class="footer-copy">© 2026 HomeHealth Connect · yehuda@homehealthconnnect.com</div>
     </div>
@@ -838,9 +838,59 @@ function selectRoleClick(role) {
 }
 
 // ── Launch app ─────────────────────────────────────────────────
-function handleLogin() { launchApp(selectedRole); }
+function showLoginError(message) {
+  var el = document.getElementById('loginError');
+  if (!el) return;
+  el.style.display = message ? 'block' : 'none';
+  el.textContent = message || '';
+}
+
+function applyBootstrap(data) {
+  PATIENTS_DB = data.patients || [];
+  INIT_VISITS = data.visits || [];
+  INIT_REFERRALS = data.referrals || [];
+  if (data.clinicians && data.clinicians.length) CLINICIANS = data.clinicians;
+  if (data.agencies && data.agencies.length) AGENCIES = data.agencies;
+  window.__session = data.user || null;
+}
+
+async function handleLogin() {
+  showLoginError('');
+  var email = document.getElementById('emailIn').value;
+  var password = document.getElementById('passIn').value;
+  try {
+    var loginRes = await fetch('/api/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, password: password })
+    });
+    var loginBody = await loginRes.json();
+    if (!loginRes.ok) {
+      showLoginError(loginBody.error || 'Sign in failed');
+      return;
+    }
+    sessionStorage.setItem('hhc_token', loginBody.token);
+    var bootRes = await fetch('/api/bootstrap', {
+      headers: { Authorization: 'Bearer ' + loginBody.token }
+    });
+    var boot = await bootRes.json();
+    if (!bootRes.ok) {
+      showLoginError(boot.error || 'Could not load records');
+      return;
+    }
+    applyBootstrap(boot);
+    launchApp(loginBody.role);
+  } catch (err) {
+    showLoginError('The application server is not available. Start it before signing in.');
+  }
+}
 
 function launchApp(role) {
+  if (!sessionStorage.getItem('hhc_token') || !window.__session) {
+    showLoginError('Sign in with an account before opening a portal.');
+    document.getElementById('loginCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
   var ld = document.getElementById('app-loading');
   ld.classList.add('active');
   setTimeout(function() {
@@ -855,6 +905,16 @@ function launchApp(role) {
     }
   }, 800);
 }
+
+window.__saveHep = async function(patientId, hep) {
+  var token = sessionStorage.getItem('hhc_token');
+  if (!token) return;
+  await fetch('/api/patients/' + encodeURIComponent(patientId) + '/hep', {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+    body: JSON.stringify({ hep: hep })
+  });
+};
 
 function exitToSite() {
   document.getElementById('app-root').classList.remove('active');
@@ -2335,152 +2395,8 @@ const DX_TEMPLATES = [
   { id: "dx17", name: "TBI / Head Injury", icon: "\u{1F9E0}", color: "#EC4899", exs: ["c1", "c4", "b2", "b3", "n1", "br1", "c5", "tr1"], notes: "Cognitive and physical deficits addressed simultaneously. Fatigue management critical." },
   { id: "dx18", name: "Wrist Fracture (Colles')", icon: "\u270B", color: "#2D7EF8", exs: ["w1", "w2", "w5", "w6", "el1", "el2", "w4", "w7"], notes: "Initiate early ROM after cast removal. Edema management throughout. Progress grip last." }
 ];
-const PATIENTS_DB = [
-  {
-    id: "p1",
-    name: "Maria Santos",
-    age: 68,
-    dob: "1958-03-12",
-    phone: "(305) 555-0142",
-    addr: "842 SW 23rd Ave, Miami, FL 33135",
-    lat: 25.762,
-    lng: -80.213,
-    emergency: { name: "Carlos Santos (Son)", phone: "(305) 555-0199" },
-    insurance: "Medicare Part A",
-    insuranceId: "1EG4-TE5-MK72",
-    physician: "Dr. Elena Reyes",
-    physicianPhone: "(305) 555-2100",
-    cond: "Post-Hip Replacement (Right THA)",
-    risk: "high",
-    adh: 42,
-    agencyId: "ag1",
-    clinicianId: "c1",
-    hep: ["h2", "h1", "a1", "k1", "b2"],
-    dx: "Post-THA",
-    allergies: "Penicillin, Sulfa drugs",
-    precautions: "Hip precautions: No flexion >90\xB0. Fall risk HIGH. WBAT.",
-    notes: "Patient lives alone. Daughter visits weekends. Home has 3 steps at entrance.",
-    vitals: { bp: "132/84", hr: "72", o2: "97%", weight: "154 lbs" },
-    files: [
-      { id: "f1", name: "Discharge Summary.pdf", type: "pdf", size: "1.2 MB", date: "2026-05-10", category: "Discharge" },
-      { id: "f2", name: "Initial Eval Report.pdf", type: "pdf", size: "890 KB", date: "2026-05-11", category: "Evaluation" },
-      { id: "f3", name: "X-Ray Report.pdf", type: "pdf", size: "2.1 MB", date: "2026-05-08", category: "Imaging" },
-      { id: "f4", name: "Insurance Auth.pdf", type: "pdf", size: "340 KB", date: "2026-05-09", category: "Insurance" },
-      { id: "f5", name: "HEP Handout.pdf", type: "pdf", size: "560 KB", date: "2026-05-12", category: "HEP" }
-    ],
-    visits: [{ date: dAgo(6), type: "soc", status: "approved" }, { date: dAgo(3), type: "followup", status: "approved" }],
-    // Scheduling
-    scheduleFreq: "2w4",
-    scheduleDays: ["Mon", "Thu"],
-    scheduleStartDate: "2026-05-11"
-  },
-  {
-    id: "p2",
-    name: "James Okafor",
-    age: 55,
-    dob: "1971-07-25",
-    phone: "(305) 555-0387",
-    addr: "1120 NW 14th St, Miami, FL 33136",
-    lat: 25.797,
-    lng: -80.213,
-    emergency: { name: "Amara Okafor (Wife)", phone: "(305) 555-0400" },
-    insurance: "Medicare Part B",
-    insuranceId: "2FH5-UK6-NL83",
-    physician: "Dr. Michael Kim",
-    physicianPhone: "(305) 555-3300",
-    cond: "CVA / Left Hemiplegia",
-    risk: "medium",
-    adh: 71,
-    agencyId: "ag1",
-    clinicianId: "c1",
-    hep: ["c1", "b2", "b3", "w2"],
-    dx: "CVA / Stroke",
-    allergies: "None known",
-    precautions: "Fall risk MODERATE. Left side weakness.",
-    notes: "Right-hand dominant. Good engagement. Motivated patient.",
-    vitals: { bp: "128/78", hr: "68", o2: "98%", weight: "182 lbs" },
-    files: [
-      { id: "f6", name: "Stroke Discharge.pdf", type: "pdf", size: "1.8 MB", date: "2026-05-05", category: "Discharge" },
-      { id: "f7", name: "MRI Report.pdf", type: "pdf", size: "3.2 MB", date: "2026-05-04", category: "Imaging" },
-      { id: "f8", name: "OT Eval.pdf", type: "pdf", size: "720 KB", date: "2026-05-06", category: "Evaluation" }
-    ],
-    visits: [{ date: dAgo(5), type: "eval", status: "approved" }, { date: dAgo(2), type: "followup", status: "pending" }],
-    scheduleFreq: "3w6",
-    scheduleDays: ["Mon", "Wed", "Fri"],
-    scheduleStartDate: "2026-05-06"
-  },
-  {
-    id: "p3",
-    name: "Dorothy Chen",
-    age: 74,
-    dob: "1952-11-04",
-    phone: "(305) 555-0521",
-    addr: "3355 Bird Rd, Miami, FL 33133",
-    lat: 25.745,
-    lng: -80.277,
-    emergency: { name: "Linda Chen (Daughter)", phone: "(305) 555-0600" },
-    insurance: "Humana PPO",
-    insuranceId: "HUM-2024-88421",
-    physician: "Dr. Sarah Wong",
-    physicianPhone: "(305) 555-4400",
-    cond: "Parkinson's Disease (Stage 2)",
-    risk: "low",
-    adh: 88,
-    agencyId: "ag1",
-    clinicianId: "c2",
-    hep: ["b2", "b3", "tr1", "c1", "br1"],
-    dx: "Parkinson's",
-    allergies: "Codeine",
-    precautions: "Freezing episodes possible. Cueing strategies needed.",
-    notes: "Very motivated. Participates in tai chi 2x/week.",
-    vitals: { bp: "118/72", hr: "64", o2: "99%", weight: "128 lbs" },
-    files: [
-      { id: "f9", name: "Neurology Report.pdf", type: "pdf", size: "1.1 MB", date: "2026-04-20", category: "Specialist" },
-      { id: "f10", name: "Parkinson's Care Plan.pdf", type: "pdf", size: "645 KB", date: "2026-05-01", category: "Care Plan" }
-    ],
-    visits: [{ date: dAgo(6), type: "soc", status: "approved" }, { date: dAgo(4), type: "followup", status: "approved" }],
-    scheduleFreq: "2w8",
-    scheduleDays: ["Tue", "Thu"],
-    scheduleStartDate: "2026-05-05"
-  },
-  {
-    id: "p4",
-    name: "Robert Dziedzic",
-    age: 80,
-    dob: "1946-02-18",
-    phone: "(305) 555-0618",
-    addr: "510 Coral Way, Miami, FL 33134",
-    lat: 25.755,
-    lng: -80.248,
-    emergency: { name: "Anna Dziedzic (Wife)", phone: "(305) 555-0700" },
-    insurance: "Medicare Part A",
-    insuranceId: "3JK7-MN8-OP94",
-    physician: "Dr. Carlos Mendez",
-    physicianPhone: "(305) 555-5500",
-    cond: "Hip Fracture Post-ORIF",
-    risk: "high",
-    adh: 55,
-    agencyId: "ag1",
-    clinicianId: "c3",
-    hep: ["h2", "a1", "k1", "b2", "b3"],
-    dx: "Hip Fracture (ORIF)",
-    allergies: "Aspirin, Latex",
-    precautions: "WBAT right hip. Fall risk HIGH. Cardiac history.",
-    notes: "Lives with wife. Two-story home \u2014 sleeping on first floor.",
-    vitals: { bp: "145/90", hr: "76", o2: "95%", weight: "201 lbs" },
-    files: [
-      { id: "f11", name: "ORIF Discharge.pdf", type: "pdf", size: "2.0 MB", date: "2026-05-12", category: "Discharge" },
-      { id: "f12", name: "Surgical Report.pdf", type: "pdf", size: "1.5 MB", date: "2026-05-08", category: "Surgical" },
-      { id: "f13", name: "Home Safety Eval.pdf", type: "pdf", size: "480 KB", date: "2026-05-14", category: "Evaluation" },
-      { id: "f14", name: "DME Order.pdf", type: "pdf", size: "220 KB", date: "2026-05-13", category: "Orders" }
-    ],
-    visits: [{ date: dAgo(5), type: "eval", status: "approved" }, { date: dAgo(2), type: "followup", status: "approved" }],
-    scheduleFreq: "2w4",
-    scheduleDays: ["Mon", "Thu"],
-    scheduleStartDate: "2026-05-13"
-  }
-];
-const CLINICIANS = [
+let PATIENTS_DB = [];
+let CLINICIANS = [
   {
     id: "c1",
     name: "Dr. Aisha Patel",
@@ -2512,30 +2428,13 @@ const CLINICIANS = [
     customRates: { ag1: { soc: 120, eval: 110, followup: 80, cosign: 42, nonvisit: 32, otdc: 105 } }
   }
 ];
-const AGENCIES = [
+let AGENCIES = [
   { id: "ag1", name: "SunCare Home Health", logo: "\u2600\uFE0F", plan: "growth", city: "Miami, FL", invoicePeriod: "biweekly" },
   { id: "ag2", name: "Pacific Recovery Group", logo: "\u{1F30A}", plan: "enterprise", city: "San Diego, CA", invoicePeriod: "monthly" }
 ];
 const DEF_RATES = { ag1: { soc: 125, eval: 115, followup: 80, cosign: 42, nonvisit: 32, otdc: 108 } };
-const INIT_VISITS = [
-  { id: "v1", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "soc", date: dAgo(6), status: "approved", notes: "Initial SOC" },
-  { id: "v2", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "eval", date: dAgo(5), status: "approved", notes: "Eval completed" },
-  { id: "v3", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dAgo(3), status: "approved", notes: "Progress noted" },
-  { id: "v4", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "followup", date: dAgo(2), status: "pending", notes: "" },
-  { id: "v5", clinicianId: "c2", patientId: "p3", agencyId: "ag1", type: "soc", date: dAgo(6), status: "approved", notes: "SOC Parkinson's" },
-  { id: "v6", clinicianId: "c2", patientId: "p3", agencyId: "ag1", type: "followup", date: dAgo(4), status: "approved", notes: "" },
-  { id: "v7", clinicianId: "c3", patientId: "p4", agencyId: "ag1", type: "eval", date: dAgo(5), status: "approved", notes: "Eval post-ORIF" },
-  { id: "v8", clinicianId: "c3", patientId: "p4", agencyId: "ag1", type: "followup", date: dAgo(2), status: "approved", notes: "" },
-  { id: "v9", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dFwd(1), status: "scheduled", notes: "" },
-  { id: "v10", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "followup", date: dFwd(3), status: "scheduled", notes: "" },
-  { id: "v11", clinicianId: "c1", patientId: "p1", agencyId: "ag1", type: "followup", date: dFwd(5), status: "scheduled", notes: "" },
-  { id: "v12", clinicianId: "c1", patientId: "p2", agencyId: "ag1", type: "cosign", date: dFwd(6), status: "scheduled", notes: "" }
-];
-const INIT_REFERRALS = [
-  { id: "r1", name: "Gloria Reyes", age: 71, dx: "Post-TKA rehabilitation \u2013 right knee. Limited ROM, pain 6/10. Gait training, ADL retraining needed.", insurance: "Medicare A", urgency: "high", lat: 25.782, lng: -80.192, addr: "842 SW 23rd Ave, Miami, FL", sentBy: "Miami General", sentAt: "2h ago", status: "open", agencyId: "ag1" },
-  { id: "r2", name: "Arthur Mbeki", age: 58, dx: "CVA ischemic \u2013 left hemiplegia. UE strengthening, cognitive ADL retraining.", insurance: "Medicare B", urgency: "high", lat: 25.797, lng: -80.213, addr: "1120 NW 14th St, Miami, FL", sentBy: "Jackson Memorial", sentAt: "5h ago", status: "open", agencyId: "ag1" },
-  { id: "r3", name: "Sandra Kim", age: 62, dx: "Shoulder replacement (TSA right). PROM per protocol, sling education, ADL mod.", insurance: "Blue Cross", urgency: "medium", lat: 25.755, lng: -80.205, addr: "720 Sunset Dr, Miami, FL", sentBy: "Mount Sinai", sentAt: "1d ago", status: "open", agencyId: "ag1" }
-];
+let INIT_VISITS = [];
+let INIT_REFERRALS = [];
 const Ico = ({ n, s = 20, c = "currentColor" }) => {
   const d = {
     home: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" }), /* @__PURE__ */ React.createElement("polyline", { points: "9,22 9,12 15,12 15,22" })),
@@ -2873,13 +2772,10 @@ const FaxScanner = ({ onReferralExtracted, onClose }) => {
     onClose();
   }, style: { width: "100%", background: `linear-gradient(135deg,${T2.teal},${T2.blue})`, border: "none", borderRadius: 13, padding: 15, color: "#fff", fontSize: 14, fontWeight: 800, cursor: "pointer", fontFamily: T2.font } }, "Send Referral \u2192"))));
 };
-const Login = ({ onLogin }) => {
-  const { dark, setDark } = useTheme();
-  const T2 = dark ? DARK_T : LIGHT_T;
-  const [role, setRole] = useState("clinician");
-  const roles = [{ id: "superadmin", label: "Super Admin", emoji: "\u{1F3E2}" }, { id: "admin", label: "Agency Admin", emoji: "\u{1F6E1}\uFE0F" }, { id: "staffing", label: "Staffing", emoji: "\u{1F4CB}" }, { id: "clinician", label: "Clinician", emoji: "\u{1F469}\u200D\u2695\uFE0F" }, { id: "patient", label: "Patient", emoji: "\u{1F499}" }];
-  return /* @__PURE__ */ React.createElement("div", { style: { minHeight: "100vh", background: T2.bg, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 22, fontFamily: T2.font } }, /* @__PURE__ */ React.createElement("div", { style: { width: "100%", maxWidth: 400 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "flex-end", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setDark((d) => !d), style: { background: T2.surface, border: `1px solid ${T2.border}`, borderRadius: 10, padding: "8px 12px", cursor: "pointer", fontSize: 16 } }, dark ? "\u2600\uFE0F" : "\u{1F319}")), /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", marginBottom: 34 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 68, height: 68, background: `linear-gradient(135deg,${T2.teal},${T2.blue})`, borderRadius: 20, margin: "0 auto 13px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 28, boxShadow: `0 0 40px ${T2.tealDim}` } }, "\u2695\uFE0F"), /* @__PURE__ */ React.createElement("div", { style: { color: T2.text, fontSize: 24, fontWeight: 900, letterSpacing: -1 } }, "HomeHealth Connect"), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 12, marginTop: 4 } }, "HIPAA-Compliant Home Health Platform")), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 7, marginBottom: 18 } }, roles.map((r) => /* @__PURE__ */ React.createElement("button", { key: r.id, onClick: () => setRole(r.id), style: { padding: "11px 8px", borderRadius: 12, border: `1px solid ${role === r.id ? T2.teal : T2.border}`, cursor: "pointer", background: role === r.id ? T2.tealDim : T2.surface, color: role === r.id ? T2.teal : T2.textMid, fontWeight: 700, fontSize: 11, fontFamily: T2.font, gridColumn: r.id === "patient" ? "1/-1" : "auto" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 17, marginBottom: 3 } }, r.emoji), r.label))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 9 } }, /* @__PURE__ */ React.createElement("input", { placeholder: "Email address", style: { background: T2.surface, border: `1px solid ${T2.border}`, borderRadius: 12, padding: "13px 15px", color: T2.text, fontSize: 14, outline: "none", fontFamily: T2.font } }), /* @__PURE__ */ React.createElement("input", { type: "password", placeholder: "Password", style: { background: T2.surface, border: `1px solid ${T2.border}`, borderRadius: 12, padding: "13px 15px", color: T2.text, fontSize: 14, outline: "none", fontFamily: T2.font } }), /* @__PURE__ */ React.createElement("button", { onClick: () => onLogin(role), style: { background: `linear-gradient(135deg,${T2.teal},${T2.blue})`, border: "none", borderRadius: 12, padding: 15, color: "#fff", fontSize: 15, fontWeight: 800, cursor: "pointer", fontFamily: T2.font } }, "Sign In \u2192")), /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", marginTop: 18, color: T2.textDim, fontSize: 10, letterSpacing: "0.6px" } }, "\u{1F512} HIPAA \xB7 BAA AVAILABLE \xB7 SOC 2 TYPE II")));
+const Login = () => {
+  return React.createElement("div", { style: { minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", color: "#94A3B8", fontFamily: "sans-serif", padding: 24 } }, "Sign in from the home page with your account.");
 };
+
 const ClinicianApp = ({ onLogout }) => {
   const T2 = useT();
   const cl = CLINICIANS[0];
@@ -2895,7 +2791,12 @@ const ClinicianApp = ({ onLogout }) => {
   const [filterAgency, setFilterAgency] = useState("all");
   const myPatients = patients.filter((p) => cl.agencyIds.includes(p.agencyId) && p.clinicianId === cl.id);
   const myAgencies = AGENCIES.filter((a) => cl.agencyIds.includes(a.id));
-  const toggleHEP = useCallback((ptId, exId) => setPatients((ps) => ps.map((p) => p.id === ptId ? { ...p, hep: p.hep.includes(exId) ? p.hep.filter((x) => x !== exId) : [...p.hep, exId] } : p)), []);
+  const toggleHEP = useCallback((ptId, exId) => setPatients((ps) => ps.map((p) => {
+    if (p.id !== ptId) return p;
+    const hep = p.hep.includes(exId) ? p.hep.filter((x) => x !== exId) : [...p.hep, exId];
+    if (window.__saveHep) window.__saveHep(ptId, hep);
+    return { ...p, hep };
+  })), []);
   const acceptReferral = (rId) => {
     const ref = referrals.find((r) => r.id === rId);
     setReferrals((rs) => rs.filter((r) => r.id !== rId));
@@ -3250,7 +3151,7 @@ const SuperAdmin = ({ onLogout }) => {
   }), tab === "revenue" && [{ plan: "enterprise", col: T2.purple, p: 2999 }, { plan: "growth", col: T2.blue, p: 1499 }, { plan: "starter", col: T2.teal, p: 699 }].map((t) => {
     const cnt = AGENCIES.filter((a) => a.plan === t.plan).length;
     return /* @__PURE__ */ React.createElement(Card, { key: t.plan, style: { borderLeft: `3px solid ${t.col}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement(Tag, { label: t.plan, color: t.col, bg: `${t.col}22` }), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 11, marginTop: 5 } }, cnt, " agenc", cnt === 1 ? "y" : "ies", " \xB7 $", t.p, "/mo")), /* @__PURE__ */ React.createElement("div", { style: { color: t.col, fontWeight: 900, fontSize: 20 } }, fmt$(cnt * t.p))));
-  }), tab === "platform" && [["\u{1F512}", "HIPAA & Compliance", "BAA, audit logs, encryption"], ["\u{1F4B3}", "Billing Engine", "Stripe, biweekly & monthly invoices"], ["\u{1F916}", "AI Risk Model", "Adherence, readmission alerts"], ["\u{1F4E1}", "EHR Integrations", "Epic, Cerner, MatrixCare"]].map(([i, l, d]) => /* @__PURE__ */ React.createElement(Card, { key: l, style: { display: "flex", gap: 12, alignItems: "center" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 22 } }, i), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { color: T2.text, fontWeight: 600 } }, l), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 11 } }, d)))));
+  }), tab === "platform" && [["\u{1F512}", "Security status", "Not HIPAA compliant. BAA and hosted database still required."], ["\u{1F4B3}", "Billing Engine", "Stripe, biweekly & monthly invoices"], ["\u{1F916}", "AI Risk Model", "Adherence, readmission alerts"], ["\u{1F4E1}", "EHR Integrations", "Epic, Cerner, MatrixCare"]].map(([i, l, d]) => /* @__PURE__ */ React.createElement(Card, { key: l, style: { display: "flex", gap: 12, alignItems: "center" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 22 } }, i), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { color: T2.text, fontWeight: 600 } }, l), /* @__PURE__ */ React.createElement("div", { style: { color: T2.textMid, fontSize: 11 } }, d)))));
 };
 const useClockWeather = () => {
   const now = /* @__PURE__ */ new Date();
@@ -3285,6 +3186,9 @@ const PatientApp = ({ onLogout }) => {
   const [extraAppts, setExtraAppts] = useState([]);
   const { time, weather } = useClockWeather();
   const pt = PATIENTS_DB[0];
+  if (!pt) {
+    return /* @__PURE__ */ React.createElement("div", { style: { padding: 24, color: "#94A3B8" } }, "No patient record is available for this account.");
+  }
   const myExs = ALL_EX.filter((e) => {
     var _a;
     return (_a = pt.hep) == null ? void 0 : _a.includes(e.id);
@@ -3413,6 +3317,10 @@ function AppShell() {
 
   var theme = { dark: dark, setDark: setDark };
   var logout = function() {
+    var token = sessionStorage.getItem('hhc_token');
+    sessionStorage.removeItem('hhc_token');
+    window.__session = null;
+    if (token) fetch('/api/logout', { method: 'POST', headers: { Authorization: 'Bearer ' + token } });
     setRole(null);
     if (window.exitToSite) window.exitToSite();
   };

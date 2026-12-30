@@ -116,6 +116,7 @@
 		E2246FEF39F2795102051376 /* n6.png in Resources */ = {isa = PBXBuildFile; fileRef = 94AAA7847FB8F48F03166A73 /* n6.png */; };
 		E376C05F58A8C29BE59167BD /* k1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9783F600F24AC44CD7CD5228 /* k1.png */; };
 		E4511B8673CAAED1F1B40301 /* k3.png in Resources */ = {isa = PBXBuildFile; fileRef = EC5B89CC5C7173345A557BF0 /* k3.png */; };
+		E6FF72E51009D6A6EE62684D /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7072E41043BD044ED8E560F /* APIClient.swift */; };
 		EA3A55DB0423C1A7F90EE37F /* k2.png in Resources */ = {isa = PBXBuildFile; fileRef = 0AC02D72CAE6437582146849 /* k2.png */; };
 		F3B46D70A9755CE66C0E88A2 /* sh7.png in Resources */ = {isa = PBXBuildFile; fileRef = CC7B32F7DC46C103E5D80721 /* sh7.png */; };
 		F6F262C41E9C22F9FB9BBF49 /* n7.png in Resources */ = {isa = PBXBuildFile; fileRef = 061C5CB36BD53FF0D048F99C /* n7.png */; };
@@ -220,6 +221,7 @@
 		C509B0F81EFEE954D745295F /* fb2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fb2.png; sourceTree = "<group>"; };
 		C5F42A9D1DC61196864D970A /* PatientAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientAppView.swift; sourceTree = "<group>"; };
 		C620A6D1CDC36206EEEB1B0A /* tr10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tr10.png; sourceTree = "<group>"; };
+		C7072E41043BD044ED8E560F /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 		CC2846287291E8C6FA68B291 /* h6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = h6.png; sourceTree = "<group>"; };
 		CC7B32F7DC46C103E5D80721 /* sh7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sh7.png; sourceTree = "<group>"; };
 		CF273E1A4992A56C05972BC0 /* a5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a5.png; sourceTree = "<group>"; };
@@ -268,6 +270,7 @@
 		1D7C9015C42B978C383C8AFF /* HomeHealthConnect */ = {
 			isa = PBXGroup;
 			children = (
+				C7072E41043BD044ED8E560F /* APIClient.swift */,
 				62CAC16DE45E2C952BE2D531 /* AppStore.swift */,
 				36345F286FD1B5242A3F929D /* Assets.xcassets */,
 				F528C6F40925CDDA69C3E9D4 /* HomeHealthConnectApp.swift */,
@@ -587,6 +590,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E6FF72E51009D6A6EE62684D /* APIClient.swift in Sources */,
 				818CD6120BB89E71BDE29555 /* AdminAppView.swift in Sources */,
 				5AE682E32FDAAF567031D3D8 /* AppStore.swift in Sources */,
 				F8086227BDCAF241B83406EA /* ClinicianAppView.swift in Sources */,
